@@ -1,6 +1,6 @@
 [package]
 name = "sk1llz"
-version = "0.1.0"
+version = "0.1.4"
 edition = "2021"
 authors = ["copyleftdev"]
 description = "A package manager for AI coding skills"
