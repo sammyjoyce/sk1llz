@@ -2,7 +2,7 @@
   <img src="media/logo.png" alt="$K1LLZ Logo" width="400">
 </p>
 
-# $K1LLZ⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍‌​‌‌​​‌‌‍​​‌‌​‌​‌‍​‌‌​​​‌‌‍​​​​​‌​‌‍​​​​‌​​‌‍‌​‌‌‌​‌​⁠‍⁠
+# $K1LLZ
 
 **Decades of wisdom. Instant transfer.**
 
@@ -211,6 +211,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new skills.
 - Graphics (Carmack, Abrash)
 - Kernel developers (Torvalds, Love)
 - Security researchers (Schneier, Ptacek)
+
+---
+
+## Where this comes from
+
+This is a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), taken in April 2026. Most of the skills and the first version of the program are that author's work. The commit history shows what changed here since.
+
+**Hidden marks, removed on 25 December 2026.** Until then, 235 Markdown files here held an invisible mark made of zero-width characters, and this README didn't say so. A tool from the original project wrote them, to show where a copy came from. Each mark held the letters `SK1L`, a version number, a hash of `copyleftdev/sk1llz`, a hash of the file path, a time and a checksum. They held no instructions.
+
+The marks and the tool are gone, and `meta/validation/validate.py` now fails if zero-width characters come back. If you installed skills before, your copies still have the marks. `sk1llz` up to v0.1.3 also downloads every skill from the original repository, where the files are still marked. Update to v0.1.4, which downloads from this one, and install your skills again.
 
 ---
 

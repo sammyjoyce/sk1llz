@@ -4,7 +4,7 @@ description: Understand network protocols in the style of W. Richard Stevens, au
 tags: networking, tcp, udp, sockets, unix, protocols, ip, http, systems-programming, low-level
 ---
 
-# W. Richard Stevens Network Protocol Style Guide⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​​​‌​​‌‌‍‌​‌‌​​​‌‍​‌‌‌‌​‌‌‍​​‌​‌‌‌‌‍​​​​‌​​‌‍‌‌​‌‌​​​⁠‍⁠
+# W. Richard Stevens Network Protocol Style Guide
 
 ## Overview
 

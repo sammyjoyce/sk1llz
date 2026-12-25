@@ -73,7 +73,7 @@ jobs:
               (only the generated_at timestamp should differ — matches CI's check)
             - Validate all skills: python meta/validation/validate.py
 
-            ## Rust changes (cli/ or tools/sk1llz-dna/)
+            ## Rust changes (cli/)
             - Run cargo fmt --all -- --check in the relevant crate
             - Run cargo clippy -- -D warnings
             - Run cargo test

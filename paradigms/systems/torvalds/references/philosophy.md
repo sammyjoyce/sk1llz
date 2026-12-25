@@ -1,4 +1,4 @@
-# Good Taste — eliminating special cases by changing the data shape⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​‌‌‌​‌​‌‍‌‌​‌​​‌‌‍​‌​​​‌​​‍​​‌‌‌‌​‌‍​​​​‌​‌​‍​​‌‌​​‌‌⁠‍⁠
+# Good Taste — eliminating special cases by changing the data shape
 
 This file is the deep dive on the *single most important* mental move in this style: noticing that a special case in your code is a sign that your data structure is wrong, then restructuring so the special case becomes the normal case.
 

@@ -130,7 +130,7 @@ jobs:
 
             ## Repo layout
             - Skill definitions live under: domains/, languages/, organizations/, paradigms/, specialists/
-            - Rust CLI and tools: cli/ and tools/sk1llz-dna/
+            - Rust CLI: cli/
             - Validation scripts: scripts/ and meta/validation/
             - See CONTRIBUTING.md for the SKILL.md frontmatter format (name, description ≤200 chars).
 
