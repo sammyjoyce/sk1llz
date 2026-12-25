@@ -98,3 +98,7 @@ When using this skill, produce:
 - The exact decay path: cost, crowding, borrow, or data leakage.
 - The validation stack used to reject overfitting.
 - The live kill-switches that retire the signal before the market does it for you.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

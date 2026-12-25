@@ -192,3 +192,7 @@ tc -s qdisc show dev eth0
 3. Most common cause: shaper rate too high → bottleneck queue stayed upstream. Drop another 5–10% and retry.
 4. Second most common: hardware offload still on. Run `ethtool -k <iface> | grep -E 'tso|gso|gro'`.
 5. Third most common: NetworkManager / systemd-networkd reapplied default qdisc. Disable the relevant unit's qdisc management.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

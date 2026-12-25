@@ -124,3 +124,7 @@ NEVER use `compare-and-set!` as if it were value equality because it is easy to 
 - If replaying yesterday's inputs cannot reproduce today's behavior, time leaked into the model.
 - If changing the scheduler changes business meaning, coordination leaked into the model.
 - If the only reason a mutable cell exists is "it was convenient to thread through here", delete it or push it outward.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

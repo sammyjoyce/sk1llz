@@ -168,3 +168,7 @@ If the API already shipped and feels wrong:
 - If semver fears block all changes, you probably exposed too much trait surface; add wrappers or sealing in the next major revision.
 
 Turon's pattern is consistent: design the cheap, general, future-proof layer first; only then add the convenient, opinionated layer on top.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

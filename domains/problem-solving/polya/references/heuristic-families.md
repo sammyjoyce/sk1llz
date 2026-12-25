@@ -131,3 +131,7 @@ When in doubt: if generalization didn't give you a new tool, you diluted. Roll b
 Pólya's distinction: **an idea used once is a trick; an idea used twice is a method**. After solving, ask: *where else does this specific move apply?* If you can name a second problem (not just a problem type — a specific problem) it solves, you have extracted a method. If not, you have a trick, and the next time you need it you will not find it.
 
 This is the actual mechanism by which Pólya's "Look Back" turns problems into skill. Skip this step and the problem leaves no trace.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

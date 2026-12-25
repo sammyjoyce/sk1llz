@@ -130,3 +130,7 @@ This skill is self-contained. Do not waste context on generic SQL primers, "data
 - You have one metric that proves it.
 - You have one change that attacks the bottleneck directly, and one fallback if it fails.
 - You did not "fix" a measurement problem with a configuration change.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

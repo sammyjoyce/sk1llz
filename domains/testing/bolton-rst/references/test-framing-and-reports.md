@@ -98,3 +98,7 @@ Before reporting *any* finding, run it through these two questions:
 2. **"What would make me wrong?"** What alternative explanations exist? Could this be a test problem rather than a product problem? Could the oracle be misleading you? An RST tester does this *before* hitting "submit," not after.
 
 The second question is where amateurs and professionals part ways. Professional testers expect to be challenged and have already considered the challenge.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

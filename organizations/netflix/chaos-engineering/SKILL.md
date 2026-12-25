@@ -117,3 +117,7 @@ tags: chaos-engineering, resilience, failure-injection, distributed-systems, rel
 - State abort signals, observation signals, and why they are trustworthy.
 - State which failure models are covered and which are not.
 - State the next higher-risk experiment only if the current one passes cleanly.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

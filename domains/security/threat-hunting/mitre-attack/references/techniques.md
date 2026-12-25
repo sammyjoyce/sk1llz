@@ -274,3 +274,7 @@ url:(*dropbox* OR *drive.google* OR *onedrive*)
 | C2 | T1071, T1095 | T1573 | 16 |
 | Exfiltration | T1041, T1567 | T1048 | 9 |
 | Impact | T1486, T1490 | T1489 | 13 |
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

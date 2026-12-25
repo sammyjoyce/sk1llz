@@ -114,3 +114,7 @@ Write skew is the *only* anomaly SI introduces beyond Serializable. Audit your c
 - **Jepsen-style testing** (Aphyr's tool): run many concurrent clients, record observed histories, check against an invariant. Finds write-skew, lost-update, and ordering bugs that unit tests miss.
 - **Property-based tests** with injected interleavings: use a library that controls transaction scheduling (e.g., Elle for Clojure, Hermitage for comparing DBs).
 - **Hermitage** (github.com/ept/hermitage) is a set of test cases that show which anomalies each database allows at each level. Run your own — vendor documentation is often wrong.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

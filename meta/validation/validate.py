@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified from https://github.com/copyleftdev/sk1llz (Apache-2.0). The git history shows the changes.
 import os
 import json
 import re

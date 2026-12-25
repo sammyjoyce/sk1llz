@@ -284,3 +284,7 @@ Key lessons from their book:
 4. **Automation** - Let the computer do the work
 5. **Testing** - Test everything, test early
 6. **Performance** - Measure before optimizing
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

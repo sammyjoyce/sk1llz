@@ -69,3 +69,7 @@ Write programs to handle text streams, because that is a universal interface.
 - [The Unix Programming Environment](https://en.wikipedia.org/wiki/The_Unix_Programming_Environment)
 - [The C Programming Language (K&R)](https://en.wikipedia.org/wiki/The_C_Programming_Language)
 - [Linux Kernel Documentation](https://www.kernel.org/doc/html/latest/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

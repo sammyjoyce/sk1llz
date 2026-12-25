@@ -171,3 +171,7 @@ A connection with `cwnd:10 ssthresh:7` and `retrans:0/200` has hit a loss event 
 ## When in doubt: capture, then think
 
 `tcpdump -i <iface> -s 128 -w /tmp/<peer>.pcap host <peer>` for 30 seconds during the symptom, then analyze offline. *Reading bytes is faster than guessing.* Every senior network engineer has, at some point, spent two days debugging a "TCP problem" that a 30-second capture would have answered in five minutes.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

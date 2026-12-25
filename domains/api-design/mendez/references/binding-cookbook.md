@@ -219,3 +219,7 @@ Before merging any spec with bindings, verify:
 5. **`retain`/`durable`/`persistence`** match the business requirement, not "defaults look fine."
 6. **Binding protocol version** (`amqp` vs `amqp1`, `mqtt` vs `mqtt5`) matches the actual broker, not a guess.
 7. **Max message size** on Kafka is at or below `1048588` (the default 1 MB). If above, redesign toward thin events + S3/object-store references.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

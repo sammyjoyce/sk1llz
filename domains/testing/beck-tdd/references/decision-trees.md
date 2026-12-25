@@ -163,3 +163,7 @@ AND you're bored running the suite green → you're done.
 ```
 
 The Triangle Classifier example: Beck shipped with 6 tests. A professional tester wrote 65 tests for the same problem. Both were "right" — they were solving different problems (programmer confidence vs. exhaustive validation). Know which one you're doing.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

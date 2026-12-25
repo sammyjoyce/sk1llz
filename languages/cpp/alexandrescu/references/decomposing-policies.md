@@ -148,3 +148,7 @@ static_assert(sizeof(MessageQueue<>) == sizeof(RingBuffer<Message, 1024>),
 | A policy has nontrivial state | Construction order now matters | Either make it stateless, or make it the sole owner of that state |
 | Users instantiate all N policies in every call site | You leaked the template into public API | Provide a named default alias |
 | A policy's interface uses `virtual` | You have reinvented runtime polymorphism with extra syntax | Delete the policy; use an interface and virtual dispatch directly |
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

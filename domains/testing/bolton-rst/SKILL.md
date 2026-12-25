@@ -87,3 +87,7 @@ RST also prefers activity-based management over artifact-based management. Large
 - If you have less than an hour, run one short survey session.
 - Report the top three risks noticed, the biggest unexamined area, and the main testability issue.
 - End with the next charter you would run if given another session.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

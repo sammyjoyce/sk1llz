@@ -188,3 +188,7 @@ implementation underneath is free to change.
 - Do NOT load Vault, Consul, or Nomad product detail for a purely Terraform
   module-shape task. Do NOT load Terraform provider internals for an org-design
   discussion about golden paths.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

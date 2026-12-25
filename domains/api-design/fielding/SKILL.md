@@ -168,3 +168,7 @@ Do not collapse them.
 - Are concurrent writes protected by strong validators?
 - Does every partial-update format have clear discovery and conflict semantics?
 - Is deprecation discoverable before shutdown, with migration docs linked at runtime?
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -166,3 +166,7 @@ If you cannot answer both with measurements, you are not optimizing yet.
 - Verify that the new layout did not regress locality for the next stage of the pipeline.
 - Confirm that the change still wins when the dataset size crosses cache boundaries.
 - Keep the simplest version that still wins. The Muratori lesson is not "write gnarly code." It is "remove waste, then align the remaining work with the machine that actually runs it."
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

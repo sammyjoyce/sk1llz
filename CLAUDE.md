@@ -52,6 +52,7 @@ nix develop                       # provides rust toolchain, python+pyyaml, open
 
 - **`skills.json` is generated.** Never edit by hand. Run `python3 scripts/generate_manifest.py` after adding/renaming/removing any `SKILL.md`. CI (`.github/workflows/update-manifest.yml`) will auto-regenerate and push otherwise, and the `validate-manifest` CI job fails if the committed file drifts from what the generator produces (ignoring the `generated_at` timestamp).
 - **No zero-width characters in Markdown.** `meta/validation/validate.py` fails on them. The upstream project, `copyleftdev/sk1llz`, still stamps its files with a hidden mark, so run the check after taking anything over from there.
+- **Keep the origin line at the end of each Markdown file.** The Apache License asks for it. It says whether the file comes from `copyleftdev/sk1llz`, was changed here or was written here. When you change a file that says "From", make it "Based on ... changed in", as in the others.
 - **Skill discovery is path-driven.** `scripts/generate_manifest.py` walks from the repo root looking for `SKILL.md`, and derives `category` from the first path component and `subcategory` from the second. New skills must live under one of the five skill roots (`languages/`, `paradigms/`, `domains/`, `organizations/`, `specialists/`) or they will not appear in the manifest. `meta/skill-template/` is skipped on purpose.
 - **Frontmatter contract.** Every `SKILL.md` needs YAML frontmatter (`---` fenced) with at minimum `name` and `description`. `meta/validation/validate.py` enforces this and is gated in CI. `name` should be lowercase with hyphens and ≤64 chars; the generator also extracts `tags` (string or list) and normalizes hyphens to underscores.
 - **OpenSSL dependency.** `cli/Cargo.toml` uses `reqwest` with `rustls-tls` (no system OpenSSL needed for TLS), but `openssl`, `pkg-config`, and `openssl-sys` are still provided by `flake.nix` for transitive builds. If `cargo check` fails on `openssl-sys` outside the Nix shell, enter `nix develop` or install the system `libssl-dev` + `pkg-config` — don't work around it by patching dependency features.
@@ -68,3 +69,7 @@ Per `docs/agents/workflow.md`, durable process knowledge for agents working in t
 ## CI gates
 
 `.github/workflows/ci.yml` runs on every PR: `cargo check`, `cargo fmt --check`, `cargo clippy -D warnings`, `cargo test`, cross-platform `cargo build --release` (linux/macos/windows), manifest-regeneration diff check, and skill validation (frontmatter, no zero-width characters). All must pass. Locally, the fast pre-push check is: `cd cli && cargo fmt --all -- --check && cargo clippy -- -D warnings && cargo test` plus `python3 scripts/generate_manifest.py && python3 meta/validation/validate.py`.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -85,3 +85,7 @@ Before choosing an engine or topology, ask yourself:
 - If the column store cannot keep up with writes, reduce projection count before touching codecs; projection entropy usually hurts more than imperfect compression.
 - If anti-caching misses too often, stop tuning eviction policy first and re-check whether the working-set assumption is false. Anti-caching is for skewed access, not uniform churn.
 - If the organization insists on "one database product," keep a common parser or SQL layer and specialize the execution engines underneath. Stonebraker's compromise is shared front-end, fractured back-end.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

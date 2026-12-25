@@ -207,3 +207,7 @@ Crockford's safe JavaScript subset for advertising:
 6. Avoid `with` always
 7. Use `{}` for all blocks
 8. Put `{` on same line as control statement
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

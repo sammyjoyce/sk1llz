@@ -97,3 +97,7 @@ Before touching binary formats, ask:
 ## Done Right
 
 A Ramalho-style refactor usually deletes code. The goal is not cleverness; it is getting the interpreter, built-ins, and typing tools to cooperate because the object advertises the right protocol and nothing more.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

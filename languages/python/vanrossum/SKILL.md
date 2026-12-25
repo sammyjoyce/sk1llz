@@ -94,3 +94,7 @@ Guido-style Python is not "shorter code" or "more magic". It is code that keeps 
 - If you need constructor clarity but cannot afford pattern-matching breakage, keep only truly optional fields keyword-only and leave structural fields positional.
 - If you need hashing but one field is mutable or expensive, keep equality on that field and exclude it from hashing rather than pretending the whole object is safely immutable.
 - If recursion expresses the algorithm best but depth is unbounded, keep the recursive helper for the small case and expose an iterative driver for real workloads.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

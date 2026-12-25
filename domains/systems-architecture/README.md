@@ -75,3 +75,7 @@ Every systems architect navigates:
 - [Designing Data-Intensive Applications](https://dataintensive.net/) — Martin Kleppmann
 - [Google SRE Book](https://sre.google/sre-book/table-of-contents/)
 - [AWS Architecture Center](https://aws.amazon.com/architecture/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

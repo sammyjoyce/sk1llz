@@ -123,3 +123,7 @@ When you use this skill, produce:
 - The coordination strategy and why its semantics fit the workload.
 - The measurement plan, including which tail event counts as economically bad.
 - The exact place where you intentionally spend low-level complexity, and why it is quarantined there.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

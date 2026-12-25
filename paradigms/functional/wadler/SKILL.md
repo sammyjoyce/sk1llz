@@ -127,3 +127,7 @@ When a free/freer system feels slow, do this in order:
 - Category-theory exposition detached from code-shape, runtime behavior, or API design.
 
 Use this skill when the question is not "how do I write the code?" but "what semantic power am I willing to spend, and what will that cost me later?"
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

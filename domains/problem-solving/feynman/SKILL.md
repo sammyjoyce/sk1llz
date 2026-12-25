@@ -186,3 +186,7 @@ When using this skill, produce:
 - the single measurement or experiment that would disconfirm it.
 
 If you cannot provide those five items, say you do not yet understand it.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

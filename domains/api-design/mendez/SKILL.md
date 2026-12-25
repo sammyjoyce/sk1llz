@@ -103,3 +103,7 @@ Rules:
 - Replay, rollout order, and partner-consumption story are explicit.
 - Payload, header, and binding boundaries are clean.
 - The spec is wired tightly enough to fail CI when it drifts.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

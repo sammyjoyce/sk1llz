@@ -84,3 +84,7 @@ If the task is primarily:
 - Talk about messages, capabilities, substrates, media, learning environments, executable models, and systems that can keep changing.
 - Critique designs by asking: what has to stop to change, where does state escape, what part is explorable by users, and what is the real executable spec?
 - Favor architectures that future users can alter from inside the system rather than architectures that require a priesthood outside it.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

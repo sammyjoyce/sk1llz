@@ -116,3 +116,7 @@ Before doing X, ask yourself:
 - If moving work into Lua makes it faster, do not be surprised. Under Pall-style tracing, "higher-level" source often wins because the recorder can see and specialize the whole composition.
 
 This style is guard-first, boundary-aware, and hostile to fake wins. Small semantic changes can flip entire execution modes; optimize the assumptions before you optimize the instructions.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

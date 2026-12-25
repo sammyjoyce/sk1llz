@@ -81,3 +81,7 @@ This skill is for `Stage 2` momentum continuation, not bottom-fishing. Use it to
 - For `screeners` and `backtests`, keep the numeric thresholds above explicit and separate `stage`, `base count`, `entry type`, and `damage rules`; do not collapse them into one fuzzy score.
 - If a chart is ambiguous between `cheat`, `low cheat`, and `power play`, prefer `skip` over a forced label. This style makes money by being selective, not by always having an opinion.
 - If the user asks for automation, encode post-entry `damage detection` and `market-regime adjustment` logic; a pure entry scanner is not faithful to Minervini's real edge.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

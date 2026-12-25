@@ -14,3 +14,7 @@
 - When a request is "babysit PR, else cleanup branches", resolve the current-branch PR state first (`gh pr view --json state,number,url`): if it is `MERGED`/`CLOSED` or no open PR exists, skip watcher startup and move directly to branch hygiene to avoid monitoring a terminal PR.
 - For local branch hygiene after PR merge, use a conservative sequence: require a clean worktree, `git fetch --prune`, fast-forward `master` with `git pull --ff-only`, delete branches merged into `master`, then remove tracking branches marked `[gone]` in `git branch -vv`.
 - If `gh pr merge --squash --delete-branch` needs to switch the local checkout and the main worktree has unrelated edits, run the merge from a clean temp worktree instead of cleaning, stashing, or risking overwrite of the live worktree.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

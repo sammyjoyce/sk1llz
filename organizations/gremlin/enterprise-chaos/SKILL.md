@@ -105,3 +105,7 @@ This skill is for high-signal experiment design and review, not for explaining c
 - Halt logic uses real operational signals.
 - The chosen attack matches the failure signature you care about.
 - You know how you will interpret manual recovery, partial recovery, and false-negative cases before you run anything.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

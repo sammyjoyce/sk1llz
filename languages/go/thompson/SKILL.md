@@ -77,3 +77,7 @@ This is a philosophy skill for choosing the shape of a Go program. Use it when t
 - If a filter starts misbehaving in pipelines after "adding graceful shutdown", inspect `signal.Notify` and `SIGPIPE` before touching the write path.
 - If you need richer matching than string primitives, remember Go regexps are linear-time; choose them for irregular structure, not out of fear of backtracking bugs.
 - If a public error needs to become machine-checkable later, wrap your own sentinel or type now; do not leak a dependency's error unless you are willing to support it indefinitely.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

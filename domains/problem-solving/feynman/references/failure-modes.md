@@ -138,3 +138,7 @@ himself failed at Mode 2 famously enough that Manhattan Project colleagues
 developed the rule "only when Dick says it's true three separate times can
 you count on it." He wasn't reliable on the first pass — and he's the model.
 You won't be either. Build the rederivation loop in by default.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

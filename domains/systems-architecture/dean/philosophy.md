@@ -131,3 +131,7 @@ These jokes exist because his actual accomplishments are almost as unbelievable.
 3. **Embrace failure**: Design for partial failure from the start
 4. **Keep it simple**: Complexity is the enemy of reliability
 5. **Measure, don't guess**: Profile before optimizing
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

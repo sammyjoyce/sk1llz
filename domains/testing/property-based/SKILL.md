@@ -95,3 +95,7 @@ You are done when:
 - coverage for bug-rich buckets is measured or asserted,
 - the failure artifact is a minimized example a human can debug,
 - and the suite is spending most of its budget on meaningful executions rather than discards.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

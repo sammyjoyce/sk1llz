@@ -42,3 +42,7 @@ See [patterns/](patterns/) for detailed examples.
 - For anti-patterns to avoid, see [anti-patterns/](anti-patterns/)
 - For canonical examples, see [examples/](examples/)
 - For references (books, talks), see [references.md](references.md)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

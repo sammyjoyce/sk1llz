@@ -89,3 +89,7 @@ This is a control-loop skill, not a "tune every TCP knob" skill. If you cannot n
 - **Do NOT load** either reference until you have answered the first question in this skill: "Where is the queue I can actually control?"
 
 If you remember one rule, make it this: Jacobson-style performance work starts by locating the queue in time, not by twiddling throughput knobs in bytes.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

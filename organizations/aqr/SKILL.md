@@ -175,3 +175,7 @@ matter at least as much as the headline factor.
 - Do NOT load the reference files for conceptual debates, asset-allocation
   conversations, or "should we believe factors at all?" discussions. They are
   implementation documents and will bias you toward premature concreteness.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

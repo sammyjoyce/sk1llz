@@ -107,3 +107,7 @@ Before doing anything, ask yourself:
 - Prefer statements of the form `safe if`, `live when`, `breaks if`.
 - If proposing an optimization, state what abstract action it refines.
 - If reviewing an implementation, ask for the missing spec boundary: stable storage, leader election, state transfer, lease expiry, or membership change.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

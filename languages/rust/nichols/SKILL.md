@@ -98,3 +98,7 @@ Before doing anything significant, ask yourself:
 - Async code has a believable drop and shutdown story.
 - `rust-version` matches the actual syntax, tooling, and dependency floor you now require.
 - Errors are useful at the boundary where humans and other crates consume them.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

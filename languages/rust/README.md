@@ -75,3 +75,7 @@ Stability without stagnation.
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/) (unsafe Rust)
 - [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
 - [This Week in Rust](https://this-week-in-rust.org/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

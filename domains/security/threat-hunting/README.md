@@ -53,3 +53,7 @@ Hypothesis → Data Collection → Investigation → Response → Document
 - [Sigma Rules](https://sigmahq.io/)
 - [Threat Hunter Playbook](https://threathunterplaybook.com/)
 - [SANS Threat Hunting](https://www.sans.org/cyber-security-courses/threat-hunting-dfir/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

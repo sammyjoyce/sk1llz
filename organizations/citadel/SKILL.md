@@ -85,3 +85,7 @@ When applying this skill, produce:
 - the chosen wait model: `interrupt`, `busy-poll`, or `full bypass`,
 - the topology plan: socket, IRQ, queue, and memory placement,
 - the single next experiment, its expected failure mode, and the metric that invalidates the hypothesis.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

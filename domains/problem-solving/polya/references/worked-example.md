@@ -63,3 +63,7 @@ Every step of Pólya's framework does real work here:
 - **Look back**: the method generalizes to optimization with constraints — that insight is worth more than the original problem.
 
 The ratio of thinking to doing is roughly 90/10. Novices invert it, then wonder why they're stuck.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -108,3 +108,7 @@ You are done when you can state, for the change under review:
 - what latency or contamination failure mode is being accepted,
 - what slice or sitechunk boundaries the signal respects,
 - and what earlier stage you ruled out before changing ranking logic.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

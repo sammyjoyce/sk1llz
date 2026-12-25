@@ -97,3 +97,7 @@ From Stroustrup's work, prioritize understanding:
 3. **Type safety** - Compile-time error detection
 4. **Value semantics** - Objects as values, not references
 5. **Concepts** - Constrained templates (C++20)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

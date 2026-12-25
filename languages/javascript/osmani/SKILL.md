@@ -76,3 +76,7 @@ Use this when "make it faster" is really a sequencing problem: the browser disco
 - Low freedom: LCP asset discovery, passive-listener correctness, lifecycle hooks affecting bfcache, and any hint or priority configuration that can duplicate or mis-prioritize fetches.
 
 This is a philosophy-and-decision skill. Use it to choose the least harmful performance intervention, not to cargo-cult every available optimization.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

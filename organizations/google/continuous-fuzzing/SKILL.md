@@ -134,3 +134,7 @@ When a target has gone quiet for days, use this order:
 - The binary name, corpus strategy, and sanitizer matrix preserve historical signal instead of resetting it.
 - Public or aggregated corpora, coverage, and Introspector all agree on where the next bottleneck is.
 - CIFuzz runs long enough to be meaningful and fails loudly on real regressions.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

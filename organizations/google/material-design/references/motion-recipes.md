@@ -156,3 +156,7 @@ Save the source item id, compare on return, and start the transition only when t
 - Hero moment: up to ~**500ms** (long2) — use sparingly.
 - Choreograph **stagger** by 16–33ms between elements (one or two frames). Larger stagger reads as broken.
 - Decelerate (`emphasized-decelerate`) for *enter*; accelerate for *exit*. Mixing them feels uncanny.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

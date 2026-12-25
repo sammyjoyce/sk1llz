@@ -103,3 +103,7 @@ If your testers will slack off without scripts, they will also slack off *with* 
 When asked for testers who are "up to speed quickly," managers usually mean "banging on keys as quickly as possible." That is the wrong metric. *Banging on keys* is checking. The thing that finds bugs is *thinking about the product*, and that takes time to develop. A tester who is slow on the keys but who understands the product, the risks, and the FEW HICCUPPS oracles will find more bugs than a fast typist following a script.
 
 This is why RST emphasizes skill, training, and tacit knowledge over throughput. The Productivity Paradox is real: faster check execution does not translate to better testing, and pretending it does eventually ships a serious bug.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -65,3 +65,7 @@ Treat kernel work as damage control on a live ecosystem, not as a greenfield cod
 - Any userspace-visible change was treated as ABI work, not as an internal refactor.
 - Every commit builds and can be reverted independently.
 - The references above were loaded only when the task actually needed them.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -162,3 +162,7 @@ Vogels is active on Twitter:
 - **2020s**: Multi-region, edge computing
 
 Vogels has guided Amazon's architecture through each transition.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

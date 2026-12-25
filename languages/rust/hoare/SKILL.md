@@ -85,3 +85,7 @@ Use this skill when the problem is about aliasing, address stability, or API sha
 - If you need stable identity plus mutation plus cycles, use arenas with generation checks before you even consider self-referential structs.
 
 Hoare-style Rust is not "never share". It is "make sharing expensive enough that you only do it when the semantics truly demand it."
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -130,3 +130,7 @@ Before shipping, verify each item:
 6. [ ] Pogo-stick events (fast return to SERP) are logged as explicit negative signals, not as null events.
 7. [ ] The re-ranker runs **after** retrieval, not inside it.
 8. [ ] The signal's rolling window is bounded (Google uses 13 months; pick a window that matches your content freshness).
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

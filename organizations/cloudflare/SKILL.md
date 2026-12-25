@@ -127,3 +127,7 @@ tags: cdn, networking, performance, edge, dns, http, tls, proxy, scale, systems,
 - `Improving Origin Performance for Everyone with Orpheus and Tiered Cache`
 - `Partial Cloudflare outage on October 25, 2022`
 - `Resolving a request smuggling vulnerability in Pingora`
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

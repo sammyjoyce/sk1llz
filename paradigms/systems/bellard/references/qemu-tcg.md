@@ -132,3 +132,7 @@ This sounds expensive, but exceptions are rare (microseconds-scale), and the sav
 QEMU runs as a host on: x86_64, i386, ARM, AArch64, PowerPC, RISC-V, MIPS, s390x, SPARC. It runs as a guest: even more arches. The cost of supporting a new host is **one TCG backend** (~3000 lines of C in `tcg/<arch>/`). The cost of supporting a new guest is **one TCG frontend** (~5000–20000 lines depending on ISA complexity).
 
 That ratio — one backend per host, one frontend per guest, shared IR in the middle — is the engineering insight. If your dynamic translator only ever targets one host, you don't need the IR; just emit host code directly like TCC does. The IR exists *only* to factor host backends out of guest frontends. Don't add an IR you don't need.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

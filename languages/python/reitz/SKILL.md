@@ -78,3 +78,7 @@ Use this skill for public APIs. Do not use it to justify private cleverness, pro
 - The public surface is smaller after the change, or more explicit at the advanced layer, never both larger and blurrier.
 - Rare power-user needs have an escape hatch that does not leak into the beginner path.
 - Timeout, TLS, proxy, and streaming behavior are explicit enough that operators will not learn the semantics only in production.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

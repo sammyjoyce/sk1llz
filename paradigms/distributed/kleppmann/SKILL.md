@@ -163,3 +163,7 @@ Those four areas need concrete proofs, rehearsals, or failure drills, not taste.
 - If the product cannot tolerate cross-view skew, stop reading from projections for that flow.
 - If CRDT semantics are surprising in user tests, move back toward server-ordered collaboration for that object type instead of patching semantics ad hoc.
 - If durability math looks scary, reduce blast radius before adding more replicas: fewer partitions per node, faster repair, or smaller failure domains often beat blind cluster growth.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

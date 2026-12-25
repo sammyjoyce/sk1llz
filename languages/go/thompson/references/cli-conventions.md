@@ -224,3 +224,7 @@ A good Thompson-style tool:
 - can be piped into and out of any other tool
 
 If any of these are false, you are building an application, not a tool. That's fine — but it's a different style, and this skill does not cover it.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

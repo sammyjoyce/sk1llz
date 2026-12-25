@@ -116,3 +116,7 @@ degrades under simplification.
 - If shard hotspots cluster near seams or cities, keep the contiguous-range strategy and move to weighted boundaries; do not abandon locality-preserving partitions.
 - If cross-language results diverge, serialize canonical tokens or `uint64` IDs and re-run from authoritative geometry rather than diffing cover lists.
 - If thin polygons yield empty interiors, treat that as expected and fall back to exterior plus exact boundary evaluation.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

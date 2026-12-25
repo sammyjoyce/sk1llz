@@ -207,3 +207,7 @@ async fn example() {
 > "Fearless concurrency means you can refactor parallel code without fear of introducing data races."
 
 > "Ownership is Rust's killer feature. Everything else flows from it."
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

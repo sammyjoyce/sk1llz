@@ -203,3 +203,7 @@ tag`hello \n ${name}`;
 ```
 
 `strings` is a "frozen array" — same identity across calls for the same tagged-template call site (useful for caching). `strings.raw` is the only built-in way to see the source characters without escape processing. This is how `String.raw` is implemented.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

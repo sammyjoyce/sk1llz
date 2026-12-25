@@ -85,3 +85,7 @@ Stop the mutation pass and fix the environment instead when:
 - timeout behavior changes more than score behavior after a tool upgrade.
 
 Mutation testing earns its keep when it ranks missing behavioral checks. If it is ranking noise, fix selection and suppression before you write a single new test.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -195,3 +195,7 @@ Alexandrescu's original `ScopeGuard` (2000) is obsolete in modern C++. Its uses 
 - **Ad-hoc cleanup:** use `gsl::finally([&]{ ... })` or write a five-line local class. Do not reach for Loki's `ScopeGuard`.
 
 The original `ScopeGuard` predates lambdas. The techniques it pioneered are now built into the language.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

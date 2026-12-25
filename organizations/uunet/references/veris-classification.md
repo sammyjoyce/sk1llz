@@ -107,3 +107,7 @@ When writing a report, choose the right altitude: lay readers want pattern-level
 - **VERIS Community Database (VCDB)**: open dataset of public-knowledge incidents recorded in VERIS. <https://github.com/vz-risk/VCDB>
 - **VERIS↔ATT&CK mapping**: bidirectional translation maintained by the MITRE Center for Threat-Informed Defense, useful when integrating with detection content. <https://center-for-threat-informed-defense.github.io/mappings-explorer/external/veris/>
 - **VERIS↔CIS Controls mapping**: maps each incident pattern to the relevant CIS Critical Security Controls (Implementation Group 1 = "Essential Cyber Hygiene"). Useful when translating findings into "what to do next."
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

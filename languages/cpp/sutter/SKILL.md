@@ -108,3 +108,7 @@ Before finishing, verify:
 - Every lock scope excludes unknown code.
 
 If the code still relies on "callers will remember not to do that," it is not Sutter-grade yet.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

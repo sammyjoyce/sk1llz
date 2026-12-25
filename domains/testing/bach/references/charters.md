@@ -94,3 +94,7 @@ When a charter feels stale, pick a *tour* as its resource/lens. Each tour biases
 - [ ] The charter is not a disguised test case list.
 - [ ] The charter is not a disguised check (deterministic assertion).
 - [ ] The charter is written in language the whole team can read, not internal jargon.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

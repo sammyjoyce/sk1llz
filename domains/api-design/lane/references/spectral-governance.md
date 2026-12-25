@@ -126,3 +126,7 @@ Lane's approach extends Spectral to non-OpenAPI artifacts:
 - **Custom lifecycle schemas** — lint deployment manifests, pricing pages, etc.
 
 The linting engine is just a tool; the policies transcend any single spec format.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

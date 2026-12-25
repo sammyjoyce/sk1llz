@@ -26,3 +26,7 @@ Load this before renaming packages, adding dependencies, or choosing config and 
 
 - If the diff adds more naming ceremony than behavior, you are probably designing around hypothetical future problems.
 - If the package becomes easier for tests but harder for normal callers, you optimized the wrong client.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

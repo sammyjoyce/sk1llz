@@ -150,3 +150,7 @@ Gray disappeared at sea in 2007, but his work lives on:
 - Every distributed system builds on his foundations
 
 The science he created ensures that your bank balance survives power failures.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -90,3 +90,7 @@ High freedom: compensation semantics, workflow boundaries, and domain-level reco
 - Long read-only serializable reports keep aborting or consuming memory: run them on safe or deferrable snapshots, or move them to a replica with an explicit staleness contract.
 - Sync commit cost dominates but data loss of a short window is acceptable: use asynchronous commit with an explicit written loss budget, never `fsync=off`. PostgreSQL's documented risk window is up to three times `wal_writer_delay`.
 - You cannot make an external side effect undoable: defer it until after durable commit and pair it with an outbox plus operator-visible reconciliation, rather than pretending it is part of one atomic transaction.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

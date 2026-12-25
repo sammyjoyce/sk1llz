@@ -22,3 +22,7 @@ Load this before touching any exported Go surface.
 
 - Keep the mainline obvious. If the operation is "iterate until done," prefer a `Scan` plus `Err` shape over forcing error handling inside every loop body.
 - Pike's own survey point is useful here: the feared `if err != nil { return err }` pattern showed up only about once every page or two in open source. When you see it every few lines, question the API shape before blaming Go.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

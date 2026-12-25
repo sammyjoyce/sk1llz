@@ -98,3 +98,7 @@
 
 - **CMU 15-440: Distributed Systems**
   - Covers many Google papers
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

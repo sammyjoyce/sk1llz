@@ -36,3 +36,7 @@ Netflix pioneered chaos engineering—the discipline of proactively injecting fa
 - [Chaos Engineering Book](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/)
 - [Netflix Tech Blog](https://netflixtechblog.com/)
 - [Principles of Chaos Engineering](https://principlesofchaos.org/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

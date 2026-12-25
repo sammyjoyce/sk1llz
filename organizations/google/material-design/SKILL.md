@@ -126,3 +126,7 @@ Do NOT load the reference files for routine "make this more Material" work. This
 - `developer.android.com/develop/ui/compose/layouts/adaptive/build-adaptive-navigation`
 - `developer.android.com/codelabs/build-adaptive-apps`
 - `github.com/material-foundation/material-color-utilities`
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

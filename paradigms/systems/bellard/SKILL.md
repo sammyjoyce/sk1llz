@@ -97,3 +97,7 @@ QuickJS's `-fno-*` feature toggles shrink binaries because `qjsc` relies on link
 - **Your one-pass compiler keeps asking for "just one more" backpatch pass:** audit whether the problem is genuinely local. If it is not, stop pretending and add the smallest targeted IR at the exact seam that forced the second pass.
 - **Your QuickJS embedding leaks or crashes:** audit `JS_DupValue()` / `JS_FreeValue()` balance first, then verify every custom class exposes `gc_mark` for outgoing references, then set memory/stack/interrupt limits before debugging anything else.
 - **Your asm path benchmarks great but breaks in production:** treat the scalar C path as the oracle and re-run with adversarial widths, tails, alignment, saturation edges, and randomized buffers. If the asm is not bit-exact, delete or gate it until it is.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

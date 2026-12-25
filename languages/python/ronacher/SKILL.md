@@ -158,3 +158,7 @@ Use these rules:
 - If Jinja safety policy is unclear, bias toward `StrictUndefined`, autoescape on, narrow globals, and explicit `Markup` only where justified.
 - If Click callback interactions become tricky, simplify the surface area before adding more callbacks; parser-order bugs are cheaper to prevent than to debug.
 - If a feature requires large-app async semantics, separate app lifecycles, or cross-request mutation, treat that as evidence you are leaving Flask's sweet spot rather than a cue to add more magic.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

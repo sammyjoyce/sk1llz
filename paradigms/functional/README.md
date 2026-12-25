@@ -49,3 +49,7 @@ Monads                  → Composable computation patterns
 - [Structure and Interpretation of Computer Programs](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html)
 - [Haskell Documentation](https://www.haskell.org/documentation/)
 - [Clojure.org](https://clojure.org/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

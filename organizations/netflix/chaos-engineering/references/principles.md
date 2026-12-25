@@ -121,3 +121,7 @@ ChAP (2017) - Chaos Automation Platform
 2. **Business metrics matter most** - Users don't care about CPU; they care about streams
 3. **Automation is required** - Manual chaos doesn't scale
 4. **Culture > Tools** - Teams must embrace failure as learning
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

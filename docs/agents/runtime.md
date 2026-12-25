@@ -6,3 +6,7 @@
 - If repo intent is still under-specified after shallow path/config analysis, allow one more bounded layer from docs: read only top-level `README`-style files (plus an immediate `cli/README.md`-style surface when present), cap bytes aggressively, and map only explicit markers like `command-line`, `--json`, `stdout`, `stderr`, `TTY`, or `agent-first` into typed topic signals rather than re-tokenizing whole prose.
 - Treat explicit `--json` as a hard output contract, not a best-effort hint: commands that inherently emit non-JSON artifacts should fail with a usage error instead of mixing shell code or other raw bytes into a machine-readable workflow.
 - For this repo layout, treat `domains/*`, `languages/*`, `organizations/*`, `paradigms/*`, and `specialists/*` as the primary path namespace and treat leaf names like `hashimoto`, `cheney`, `lamport`, or `google` as low-confidence unless they line up with a language/tool/config signal; otherwise they will dominate `from-path` ranking with author/domain noise.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

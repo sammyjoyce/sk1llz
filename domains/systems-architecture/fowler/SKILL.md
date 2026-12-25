@@ -112,3 +112,7 @@ Counterintuitive Fowler-style guidance: tighter coupling inside one domain can b
 - Did I preserve delivery throughput while changing the structure?
 - Did I name what must be temporary and when it will be removed?
 - Did I avoid generic "clean code" advice and instead surface Fowler-specific failure modes?
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

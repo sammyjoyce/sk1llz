@@ -108,3 +108,7 @@ Bach's levels for describing coverage in any area — use these verbatim in stat
 - **Level 3** — "We've tested under complex, harsh, and exceptional conditions."
 
 Most teams mistake Level 1 work for Level 2 coverage. That's the single most common reporting error. If in doubt, downgrade.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

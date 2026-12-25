@@ -130,3 +130,7 @@ When reviewing code, flag every instance of:
 - [ ] `if (options.flag)` where `options` came from untrusted input — add `Object.hasOwn`
 - [ ] Plain object literal `{}` used as a user-keyed map — replace with `Map`
 - [ ] `fetch(url, options)` where `options` is a plain `{}` from user data — use `{ __proto__: null, ...validated }`
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

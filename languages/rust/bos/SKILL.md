@@ -92,3 +92,7 @@ This skill is intentionally self-contained. Do not pull in large lock-free examp
 
 - High freedom: API shape, data layout, sharding, and whether to use `Mutex` versus `RwLock` versus `OnceLock`.
 - Low freedom: memory-order proofs, CAS failure ordering, wake policy, and cache-line layout on hot atomics. Treat those as engineering constraints, not stylistic choices.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

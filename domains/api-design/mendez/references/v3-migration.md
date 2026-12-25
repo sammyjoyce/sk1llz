@@ -213,3 +213,7 @@ Keep the internal spec as the source of truth; generate or hand-write the consum
 - [ ] Code-gen produces the same integration behavior as v2 did (or differences are intentional and documented).
 - [ ] All `$ref` targets resolved; no dangling references.
 - [ ] v2 spec kept available for consumers still on old tooling.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

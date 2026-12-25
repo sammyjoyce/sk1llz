@@ -117,3 +117,7 @@ Trap: **`NavigationRail.extended` is not in the M3 spec.** It exists in Flutter 
 - **Image assets need `sw800dp` / `sw1200dp` variants** or you'll upscale `mdpi` icons across a 4K display.
 - **Touch targets stay 48dp regardless of screen size** — don't grow them with the window. Cursor users on ChromeOS expect normal-sized targets.
 - **Hover states matter on Expanded+** because cursor users exist. Wire `:hover` / `Modifier.hoverable` properly.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

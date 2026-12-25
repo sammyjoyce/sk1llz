@@ -169,3 +169,7 @@ json_strategy = st.recursive(
 # WARNING: Unbounded text() inside recursive strategies explodes generation time.
 # Always set max_size on text/binary/lists inside recursive strategies.
 ```
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

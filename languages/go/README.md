@@ -77,3 +77,7 @@ Don't panic.
 - [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments)
 - [Go Proverbs](https://go-proverbs.github.io/)
 - [GopherCon Talks](https://www.youtube.com/c/GopherAcademy)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -131,3 +131,7 @@ Look Back is not "spot-check the answer." It means:
 - If you have a method for the easier problem but not the original, stop generating new easier problems and solve the connection subproblem.
 - If you have been executing for 10 straight minutes without changing representation, asking a control question, or learning a new structural fact, you are almost certainly grinding.
 - If the problem has resisted a full focused pass, take an incubation break before reading a solution. Looking too early converts a learnable method into borrowed pattern recognition.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

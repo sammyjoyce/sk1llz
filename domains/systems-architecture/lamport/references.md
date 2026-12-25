@@ -68,3 +68,7 @@ His "My Writings" section categorizes papers by topic and includes his own refle
 - **"Distributed Systems: Concepts and Design"** by Coulouris et al.
 - **"Designing Data-Intensive Applications"** by Martin Kleppmann
 - **"Distributed Algorithms"** by Nancy Lynch
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

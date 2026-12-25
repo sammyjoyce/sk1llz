@@ -104,3 +104,7 @@ The test: after restructuring, does the code have *one* control-flow path that h
 He explicitly says in the talk: "I don't want you to understand why it doesn't have the if statement. I want you to understand that sometimes you can see a problem in a different way and rewrite it so that a special case goes away and becomes the normal case."
 
 The trick is not the pointer. The trick is the **willingness to rewrite working code because you noticed an asymmetry**. A practitioner with taste does this 50 times a day on small things. Most of those rewrites never make it into a commit — they happen between the first draft and the second draft, before anybody else sees the code. That is what "taste" is. It is not aesthetic preference; it is a reflex that triggers on `if (special)` and says *no, try again*.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

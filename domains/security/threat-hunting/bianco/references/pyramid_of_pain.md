@@ -216,3 +216,7 @@ hash_roi = (trivial_pain * low_durability) / low_effort = WORST
 1. Bianco, David. "The Pyramid of Pain" (2013)
 2. SANS Threat Hunting Summit presentations
 3. MITRE ATT&CK framework documentation
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

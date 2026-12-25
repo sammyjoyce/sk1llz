@@ -104,3 +104,7 @@ For an in-flight DDoS that exceeds your line-card filter capacity:
 - **Destination-based RTBH**: customer announces the victim /32 via iBGP with community `65535:666` (well-known `BLACKHOLE`, RFC 7999). Every edge router installs the route with next-hop `discard`/`null0`. The victim is effectively offline but the rest of the network survives.
 - **Source-based RTBH** (uRPF loose-mode + RTBH): similar but blackholes by source IP, using uRPF loose-mode to drop traffic from a malicious source. Requires uRPF in the data path which is not always feasible.
 - **BGP Flowspec** (RFC 5575/8955): announce a 5-tuple filter (src/dst IP, port, protocol, length) via BGP that gets compiled into ACLs at every edge. Far more surgical than RTBH but requires hardware support. Most modern Junos and IOS-XR can do this; many merchant-silicon routers cannot.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

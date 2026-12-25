@@ -87,3 +87,7 @@ This skill is for tests that should fail only when the product meaningfully regr
 Keep the test only if both statements remain true after a refactor:
 1. A real user-visible regression makes it fail.
 2. A behavior-preserving implementation rewrite does not.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

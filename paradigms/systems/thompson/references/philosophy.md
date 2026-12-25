@@ -83,3 +83,7 @@ On design:
 2. **"Reflections on Trusting Trust"** - Turing Award Lecture
 3. **"Plan 9 from Bell Labs"** - Plan 9 papers
 4. **"The Go Programming Language"** (2015) - Donovan & Kernighan
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -104,3 +104,7 @@ Kelley-style Zig is not "metaprogram aggressively because the language lets you.
 
 - This skill is intentionally self-contained. Do not load extra material for normal Zig implementation or review work.
 - Leave this skill only when the task is primarily about Zig version migration, `std.Build` or package-manager churn, or target-specific ABI or linker behavior; those are toolchain problems, not philosophy problems.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

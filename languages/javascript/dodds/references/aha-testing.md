@@ -162,3 +162,7 @@ cases(
 `jest-in-case` produces a separate test name per case (so failures point at
 exactly the row that broke), which is its advantage over a literal
 `forEach` + `test()`.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

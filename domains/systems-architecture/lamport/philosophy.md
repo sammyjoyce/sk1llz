@@ -73,3 +73,7 @@ If you answer "no" to any of these, you don't yet understand your system.
 > "The purpose of abstraction is not to be vague, but to create a new semantic level in which one can be absolutely precise."
 
 > "What good is a theory of programming if it only applies to toy programs?"
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

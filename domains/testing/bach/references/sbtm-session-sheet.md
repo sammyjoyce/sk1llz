@@ -182,3 +182,7 @@ If SBTM is new, do **not** drop the full protocol on day one. Bach's own advice:
 4. **Month 3:** introduce parser tags only if you actually plan to parse them. If you don't, don't bother — the overhead is pure ceremony.
 
 Teams that adopt all of this in week 1 produce beautifully formatted sheets that contain nothing real. Teams that adopt it incrementally produce sheets that are occasionally messy but always honest. Pick honest.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

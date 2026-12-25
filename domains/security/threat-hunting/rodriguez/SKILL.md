@@ -99,3 +99,7 @@ description: "Build and review threat hunts in Roberto Rodriguez's Threat Hunter
 - Name the expected benign slice and how you would baseline it.
 - State validation method: OTRF dataset, lab replay, or explicit validation debt.
 - End with blind spots and known bypasses, not just matches.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

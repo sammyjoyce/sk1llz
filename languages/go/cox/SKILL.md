@@ -86,3 +86,7 @@ Before reviewing a release candidate, read the target module's `go.mod`, exporte
 ## When to escalate to `/v2`
 
 Cut a new major version when you cannot preserve the old name and old type relationships at the same time: changed function signatures, redefined exported semantics, removed symbols, or a package that has accreted mutually incompatible responsibilities. Keep the old line stable, document the migration, and let users move incrementally.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

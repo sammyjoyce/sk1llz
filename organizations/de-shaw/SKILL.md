@@ -118,3 +118,7 @@ If portfolio construction is the bottleneck:
   Hypothesis generation, factor combinations, alternative hedges, and execution design. Explore broadly, but keep a written falsification rule and a live economics check.
 - Low freedom:
   Timestamp handling, validation splits, borrow assumptions, cost accounting, and reporting claims. These are not creative surfaces. Use explicit gates and reject "close enough" shortcuts.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

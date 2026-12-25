@@ -78,3 +78,7 @@ Meyers' distinctive approach:
 - Each item has clear rationale
 - Exceptions and caveats explicitly noted
 - "Consider" vs "Always" distinction
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

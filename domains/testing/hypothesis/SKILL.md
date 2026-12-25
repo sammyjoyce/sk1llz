@@ -146,3 +146,7 @@ Return:
 5. the exact next lever to pull if the first fix fails
 
 Do not end with "ran more examples." End with what changed in search quality or reproducibility.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

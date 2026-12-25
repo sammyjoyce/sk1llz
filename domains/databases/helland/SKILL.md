@@ -147,3 +147,7 @@ Use these as reasoning shapes, not cargo-cult constants. The point is to size `N
 - If a retry arrives months later from a different session, is the answer still correct?
 
 If any answer is "no," the design is not yet Helland-safe.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

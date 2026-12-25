@@ -45,3 +45,7 @@ Better than C: more expressive, safer, faster to write.
 - [Zig Learn](https://ziglearn.org/)
 - [Zig News](https://zig.news/)
 - [Zig Software Foundation](https://ziglang.org/zsf/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

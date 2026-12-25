@@ -178,3 +178,7 @@ void store(T&& x) {
 - **`decltype(auto)`** — use in forwarding wrappers that need to preserve reference-ness of the return. Not for ordinary functions; `auto` is almost always what you want.
 - **CTAD (C++17):** class template argument deduction — `std::pair p{1, 2.0};` deduces `std::pair<int, double>`. Write a deduction guide when the defaults mis-deduce (especially for types that store references).
 - **Concept-constrained `auto` in function parameters (abbreviated templates, C++20):** `void f(std::integral auto x)` is shorthand for `template <std::integral T> void f(T x)`. Good for one-off templates; use full form for anything non-trivial.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

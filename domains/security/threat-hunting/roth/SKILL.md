@@ -87,3 +87,7 @@ Roth's style is not "write more rules." It is "ship rules that survive backend t
 - If benign tools collide with malicious strings in YARA, move benign markers into `$fp*` logic or tool-specific false-positive filters instead of globally excluding whole directories.
 - If LOKI filename IOCs are noisy, use its `Regex;Score;False-positive Regex` format before resorting to broad path exclusions.
 - If references are unstable or private, prefer `Internal Research` over dead links and preserve the analytic rationale in metadata, not in tribal memory.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

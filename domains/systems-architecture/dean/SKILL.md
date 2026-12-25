@@ -108,3 +108,7 @@ Before changing the architecture, ask:
 - Export health plus enough live metrics to answer "why is it slow?" without redeploying.
 - Capture all error RPCs and sample slow requests at concrete thresholds such as 50 ms, 100 ms, 500 ms, and 1 s, not just averages.
 - If you cannot tell whether the pain is CPU, lock contention, packet loss, hot key, or queueing, the design is not production-ready.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

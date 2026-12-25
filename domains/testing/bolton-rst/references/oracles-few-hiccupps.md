@@ -72,3 +72,7 @@ The deep practitioner move: use SFDIPOT *during the kickoff conversation with de
 ## When to skip parts of FEW HICCUPPS
 
 You're allowed. Bolton encourages it. If the product has no marketing image (internal tool), skip Image. If there are no relevant statutes, skip Statutes. The mnemonic is a reminder, not a checklist. Practitioners pick the 4–6 oracles most relevant to their context and apply them deeply rather than applying all 12 superficially.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

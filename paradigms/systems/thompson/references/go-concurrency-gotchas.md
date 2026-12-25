@@ -152,3 +152,7 @@ for {
 - Go Memory Model (2022). https://go.dev/ref/mem
 - Cox, R. Channels-vs-mutexes guidance in `sync` docs. https://pkg.go.dev/sync
 - uber-go/automaxprocs. https://github.com/uber-go/automaxprocs
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

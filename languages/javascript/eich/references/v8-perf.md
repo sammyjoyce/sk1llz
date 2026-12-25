@@ -142,3 +142,7 @@ function render(n) {
 ```
 
 The `switch` is cheap; the IC cliff inside a generic `render` is not.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

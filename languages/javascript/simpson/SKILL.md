@@ -83,3 +83,7 @@ JavaScript is rarely "weird" at random. Most failures reduce to one of six syste
 - Replace host APIs with tiny stand-ins. If the bug disappears, you were debugging the host, not the language.
 - Turn hidden work into explicit work: normalize values before compare, pass the receiver explicitly, materialize the queue boundary, or swap object-as-map code for `Map`.
 - If you still cannot explain the behavior in one sentence, the code is not understood yet and should not be generalized.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

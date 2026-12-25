@@ -195,3 +195,7 @@ new; map what you have."
 | A vendor has docs but no contract | Generate a draft OpenAPI, then test consumer-critical flows against reality |
 | Multiple versions are mixed in one contract | Split the artifacts before discussing breaking changes |
 | Deprecation timing is disputed | Pull usage by API key for at least 30 days and decide with business stakeholders, not only engineering |
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

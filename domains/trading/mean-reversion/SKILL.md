@@ -101,3 +101,7 @@ If borrow, funding, or spread costs widen enough that the expected snap-back bar
 - The best fade is usually a stable regime, a respected anchor, and a move that is stretched enough to matter but not so large that the market is repricing.
 - Small dislocations around objective anchors often outperform dramatic chart extremes around subjective means.
 - If a setup needs multiple narratives to justify why the reversion is "still coming," it is usually no longer a Scarface-style trade.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

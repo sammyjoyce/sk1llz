@@ -126,3 +126,7 @@ This skill is intentionally self-contained.
 - You can explain the change in terms of sharing, cardinality, or unfolding availability, not "the benchmark went up".
 - You have one artifact that proves the old story was wrong or the new story is right.
 - You know which budget you spent: heap, code size, compile time, register pressure, or lost sharing.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

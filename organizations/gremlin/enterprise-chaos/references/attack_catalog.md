@@ -358,3 +358,7 @@ duration: 300
 | Network Latency | P99 latency, timeout rate, retry rate |
 | Packet Loss | Error rate, retry rate, circuit breaker trips |
 | Process Kill | Recovery time, data loss, request failures |
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

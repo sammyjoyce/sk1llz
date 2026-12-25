@@ -77,3 +77,7 @@ description: >
 - Every handler path fits in one breath: save `errno`, set flag or tiny write, restore `errno`, return.
 - Every fixed-size copy states whether the destination is a string, a character sequence, or raw bytes.
 - Every "compiler bug" suspicion has already survived the warning and sanitizer ladder above.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

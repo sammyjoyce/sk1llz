@@ -1,3 +1,4 @@
+// Modified from https://github.com/copyleftdev/sk1llz (Apache-2.0). The git history shows the changes.
 use clap::{ArgAction, Args, CommandFactory, Parser, Subcommand, ValueEnum};
 use clap_complete::{generate, Shell};
 use colored::Colorize;

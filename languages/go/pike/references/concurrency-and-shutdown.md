@@ -28,3 +28,7 @@ Load this before adding goroutines, channels, or pipeline stages.
 - Write down who owns each mutable value.
 - Write down who closes each channel.
 - Write down how the last goroutine exits on success, on cancellation, and on partial failure.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

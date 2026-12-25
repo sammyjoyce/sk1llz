@@ -120,3 +120,7 @@ Do NOT load it for quick questions about session duration or the PROOF mnemonic.
 - Testing GenAI or LLM features:
   - Treat the model as a flaky platform, not an app.
   - Measure variation first. One clean run proves almost nothing.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

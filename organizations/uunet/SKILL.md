@@ -72,3 +72,7 @@ UUNET thinking is about economic routing under unsafe failure modes. Assume ever
 
 - Treat BGP safety controls, ROV or ROA scope, and incident labeling as hard constraints; improvisation here creates outages or legal problems.
 - Treat peering posture, cold-vs-hot potato, and capacity targets as heuristics; the right answer depends on geography, contracts, and who owns the eyeballs.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

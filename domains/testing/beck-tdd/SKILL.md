@@ -83,3 +83,7 @@ The expensive lesson: every flaky or structure-cementing test taxes the entire s
 - Before designing a matrix of cases that looks combinatorial, READ `references/test-desiderata.md` for composability first.
 - Do NOT load either reference file for routine pure-function or in-memory TDD on a known interface; the body above is enough.
 - Do NOT load `references/test-desiderata.md` when the real question is "should I route out of TDD entirely?" That is a `references/decision-trees.md` problem.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

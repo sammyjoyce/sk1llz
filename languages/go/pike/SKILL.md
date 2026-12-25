@@ -93,3 +93,7 @@ Use this skill when the hard part is not writing Go syntax but keeping the packa
 - If channel ownership is unclear after two passes, simplify: collapse stages, use a worker function plus callback, or use a mutex. Confused ownership is a design smell, not a documentation problem.
 - If package naming is contentious, sketch three real call sites and pick the name that makes those selectors shortest and least repetitive.
 - If a performance change needs extra machinery, keep the simple version beside the optimized path until benchmarks on production-like inputs prove the complexity earned its keep.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

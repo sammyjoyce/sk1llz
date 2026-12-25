@@ -299,3 +299,7 @@ Root causes:
 4. **Continuous integration** - Fuzz on every commit
 5. **Triage quickly** - Fix bugs before they multiply
 6. **Measure coverage** - Track progress over time
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

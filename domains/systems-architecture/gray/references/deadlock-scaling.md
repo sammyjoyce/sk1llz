@@ -75,3 +75,7 @@ If you run a replicated system, these metrics are the early-warning signals:
 - **Reconciliation / conflict-resolution rate** (for lazy schemes). Same story — track the slope.
 - **p99 transaction duration.** The fifth-power `Actions` dependency means a workload that drifts from 3 writes/txn to 6 writes/txn silently increases deadlock rate by 32×.
 - **Replica lag** for lazy-master. When lag exceeds the window in which a client might read-your-writes, you have a correctness bug waiting to happen.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

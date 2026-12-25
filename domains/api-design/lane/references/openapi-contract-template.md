@@ -215,3 +215,7 @@ components:
 - [ ] Input schemas are separated from output schemas (no `readOnly` hacks)
 - [ ] At least one `example` per request body and non-trivial response
 - [ ] Version lives in `servers[].url`, not in path segments
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

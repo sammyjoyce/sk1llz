@@ -8,3 +8,7 @@
 - Recommendation is a typed signal pipeline, not a flat token bag: keep `from-text` and `from-path` separate until scoring, preserve path evidence as typed language/config/doc/source signals with counts or confidence, and make exact typed matches outrank fragment matches so path analysis does not get swamped by short extension leakage.
 - `from-path` must also respect the repo’s topical namespace layout: `domains/`, `languages/`, `organizations/`, `paradigms/`, and `specialists/` are meaningful, but the final author/org leaf under those trees is usually low-confidence path noise unless a config file or stronger topic signal reinforces it.
 - When the repo itself documents its purpose clearly, treat that as first-class recommendation evidence: a bounded read of `README.md` and immediate CLI-facing docs should be able to reinforce `cli`, `automation`, `terminal`, and `agents` intent without reading deep prose or scanning the full tree.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

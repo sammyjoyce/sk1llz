@@ -154,3 +154,7 @@ With 3 generals and 1 traitor:
 - **TLC**: Model checker
 - **TLAPS**: Proof system
 - **PlusCal**: Algorithm language that compiles to TLA+
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

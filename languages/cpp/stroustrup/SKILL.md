@@ -127,3 +127,7 @@ Can the seam be wrapped without breaking ABI?
 - If a C interface forces raw pointers, pair them with `not_null`, `span`, `zstring`, or explicit size/lifetime comments at the seam and keep the unsafeness from spreading inward.
 
 The Stroustrup target is not "code that looks modern." It is code whose safety and performance story survives tooling, refactoring, and scale.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

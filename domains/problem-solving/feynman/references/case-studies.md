@@ -187,3 +187,7 @@ imitate that part.
 | 12 problems | Keep open problems resident | ~10–12, live in working memory |
 | Challenger | Single-variable isolation | 1 variable, 1 observation, <60 seconds |
 | SU(3) blind spot | Match representation to phenomenon | When the object is formal, use formalism |
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

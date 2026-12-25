@@ -139,3 +139,7 @@ After enabling fidelity, **re-verify on/role contrast**. Fidelity sometimes push
 .card { background: var(--md-sys-color-surface-container); }    /* not surface + tint */
 .dialog { background: var(--md-sys-color-surface-container-high); }
 ```
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

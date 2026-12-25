@@ -69,3 +69,7 @@ tags: c++, algorithms, stl, ranges, refactoring, sean-parent, no-raw-loops
 - The call site reads like intent, not control flow.
 - The chosen algorithm makes stability, movement, and evaluation semantics explicit.
 - If a raw loop survives, it lives inside a named helper with a contract that the standard algorithms could not express.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

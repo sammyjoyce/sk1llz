@@ -113,3 +113,7 @@ If your series is more than ~10 patches, you are usually trying to do too much i
 7. Send with `git send-email`, plain text, to the maintainer + mailing list listed in `MAINTAINERS` for the changed file. HTML mail and attachments are auto-discarded by some maintainers.
 
 If any step in this list feels like overkill for "such a small patch", that is exactly the patch where the rule will catch a real bug. The rules exist because they each came from an actual disaster.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -116,3 +116,7 @@ Jim Gray disappeared at sea on January 28, 2007. His legacy includes:
 
 - **Stanford CS245: Principles of Data-Intensive Systems**
   - Transaction processing foundations
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -88,3 +88,7 @@ Before changing code, ask yourself:
 - Do **NOT** load `references/v8-perf.md` for ordinary feature work, code review with no profile evidence, or cross-engine library code that has not been benchmarked on the target runtime.
 - Do **NOT** load `references/prototype-pollution.md` when every key is compile-time authored and the object never accepts user input or third-party merge data.
 - Do **NOT** load `references/coercion-traps.md` for straightforward typed code paths where there is no equality/defaulting/coercion behavior under review.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -155,3 +155,7 @@ In practice `uint8_t*` is safe to alias anything. `int8_t*` is *not* guaranteed 
 ```
 
 For CI: add `-fsanitize=undefined,address` builds. For release: consider `-fno-strict-aliasing` if your code has *any* legacy pointer-cast patterns you haven't fully audited. Linux chose this trade-off; you probably should too unless you measure a real speedup.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

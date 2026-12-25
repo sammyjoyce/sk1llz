@@ -35,3 +35,7 @@ Gremlin commercialized and standardized chaos engineering, making it accessible 
 - [Gremlin Tutorials](https://www.gremlin.com/community/tutorials/)
 - [Chaos Engineering Guide](https://www.gremlin.com/community/tutorials/chaos-engineering-the-history-principles-and-practice)
 - [Gremlin Documentation](https://www.gremlin.com/docs/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

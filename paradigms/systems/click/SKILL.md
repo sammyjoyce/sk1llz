@@ -120,3 +120,7 @@ Forced directives are not omnipotent. Even an explicit `inline` directive is sti
 - Stop and switch to cache economics if multiple unrelated methods look fine individually but queues and sweeps stay unhealthy.
 - Stop and consider Graal if the dominant loss is flow-sensitive allocation elimination that C2 structurally does not do well.
 - Stop and revert if a change improves throughput but worsens recompile rate, queue depth, or p99. Click-style tuning treats those as real costs, not acceptable collateral.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

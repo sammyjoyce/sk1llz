@@ -283,3 +283,7 @@ _Static_assert((int)0x80000000 == INT_MIN, "32-bit int must exist");
 ```
 
 These fire at compile time on the one-in-a-million platform that would break your bit-twiddling code.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

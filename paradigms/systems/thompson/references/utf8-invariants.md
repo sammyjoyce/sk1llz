@@ -87,3 +87,7 @@ Never "sanitize" UTF-8 by replacing invalid bytes with `?` or `U+FFFD` *before* 
 - RFC 3629 (2003). *UTF-8, a transformation format of ISO 10646*. https://datatracker.ietf.org/doc/html/rfc3629
 - Höhrmann, B. (2009). *Flexible and Economical UTF-8 Decoder*. https://bjoern.hoehrmann.de/utf-8/decoder/dfa/
 - Lemire, D. & Keiser, J. (2020). *Validating UTF-8 in less than one instruction per byte*. https://arxiv.org/abs/2010.03090
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

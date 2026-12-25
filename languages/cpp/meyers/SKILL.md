@@ -80,3 +80,7 @@ Use this skill as a semantic trap detector, not a style checklist. Meyers' metho
 - Give advice as short, testable items with the hidden failure mode attached.
 - Favor "choose X because Y breaks under Z" over historical explanation.
 - When in doubt, show which overload wins, which special member is generated or suppressed, and what runtime cost or lifetime bug follows.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

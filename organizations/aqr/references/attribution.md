@@ -149,3 +149,7 @@ For any live factor book, compute and review monthly:
 If all eight diagnostics are "normal for a drawdown" and the spread
 is wide, the correct action is **do nothing**. Capitulating here is
 the single most expensive mistake in factor investing.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

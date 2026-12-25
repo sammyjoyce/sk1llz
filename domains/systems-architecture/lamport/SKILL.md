@@ -110,3 +110,7 @@ Use this when the work can silently corrupt a replicated history: consensus, lea
 - Which intermediate configurations exist during membership change?
 - What is the catch-up rule for new or repaired nodes?
 - What metric proves election tuning is working: term churn, failed failovers, or stale-read incidents?
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

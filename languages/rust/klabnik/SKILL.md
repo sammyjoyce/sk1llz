@@ -295,3 +295,6 @@ Klabnik writes code by asking:
 4. **Build complexity gradually**
 5. **Always provide working code**
 
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

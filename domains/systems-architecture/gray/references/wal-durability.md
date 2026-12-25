@@ -123,3 +123,7 @@ Before shipping any durability-critical code, walk the list:
 - [ ] Checkpoints are triggered by both time and WAL size; interval bounds recovery time.
 - [ ] You have run a power-pull test on the real hardware and counted lost transactions.
 - [ ] Recovery is *replayed*, not reconstructed from backups.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

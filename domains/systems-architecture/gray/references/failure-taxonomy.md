@@ -149,3 +149,7 @@ This is where most distributed workflow engines (Temporal, AWS Step Functions, C
 6. **Compensating transactions** — for anything committed that may need to be "undone."
 7. **Leading edge, not bleeding edge** — update on a cadence, canary everything.
 8. **Automate operations** — human error is 42% of outages; the only fix is to remove the human from the loop wherever possible.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

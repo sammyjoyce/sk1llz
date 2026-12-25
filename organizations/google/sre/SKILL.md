@@ -167,3 +167,7 @@ Spend error budget to expose broken systems when you need the signal. If the onl
 - Stakeholders want an impossible target: bring dependency math and toil cost to the meeting instead of arguing from taste.
 - Canary signal is noisy: Google recommends one canary at a time. Multiple simultaneous canaries contaminate the baseline and increase cognitive load exactly when fast reasoning matters.
 - Low-QPS pages are useless noise: prefer synthetic traffic or grouping by shared failure domain before lowering the SLO. Lower the SLO only when the business truly accepts the extra failure impact.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

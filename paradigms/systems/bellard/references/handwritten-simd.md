@@ -142,3 +142,7 @@ For everything else, write good C with `restrict`, alignment hints, and short lo
 Yes, but with caveats. dav1d demonstrates `x86inc.asm`-style abstractions for AArch64 NEON. The macro layer is different (`aarch64-asm.S` conventions), but the same five rules apply: hand asm in a separate file, abstract register naming, scalar C reference, `checkasm`, autovec disabled.
 
 SVE and RVV (vector-length-agnostic ISAs) are harder — the register-width abstraction in `x86inc.asm` doesn't translate directly because SVE can be any width from 128 to 2048 bits at runtime. For SVE, intrinsics actually become more attractive because the compiler must know the runtime vector length anyway. For RVV, the ecosystem is still settling and there's no clear winner. **For x86 and AArch64, hand asm with macros is settled best practice. For SVE/RVV, watch the dav1d and FFmpeg mailing lists before committing.**
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

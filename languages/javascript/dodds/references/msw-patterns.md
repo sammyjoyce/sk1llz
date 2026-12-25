@@ -151,3 +151,7 @@ twice in one test for the same route, the second wins. Reset clears the stack.
 If you use `node-fetch` v2 or `axios` with the http adapter, you may need
 `msw/node`'s interceptor configuration. v2 uses `@mswjs/interceptors` which
 covers `http`, `https`, `XMLHttpRequest`, and `fetch`.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

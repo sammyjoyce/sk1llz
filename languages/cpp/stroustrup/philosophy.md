@@ -96,3 +96,7 @@ When facing a design decision, ask:
 4. Would a C programmer understand the performance characteristics?
 
 If the answers are favorable, you're thinking like Stroustrup.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

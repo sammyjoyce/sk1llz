@@ -48,3 +48,7 @@ Google's engineering culture emphasizes scale, reliability, data-driven decision
 - [Google SRE Workbook](https://sre.google/workbook/table-of-contents/)
 - [OSS-Fuzz Documentation](https://google.github.io/oss-fuzz/)
 - [Google Research Publications](https://research.google/pubs/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

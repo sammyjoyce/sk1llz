@@ -156,3 +156,7 @@ A Kennedy-style change is done when you can state, in one sentence each:
 - which runtime bill you reduced,
 - which measurement proved it,
 - and which guarantee you intentionally kept or gave up.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -257,3 +257,6 @@ When the borrow checker rejects code:
 3. Can I restructure to avoid the conflict?
 4. Is the borrow checker revealing a real bug?
 
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

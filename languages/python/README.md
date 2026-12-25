@@ -79,3 +79,7 @@ Namespaces are one honking great idea -- let's do more of those!
 - [PEP 20 — The Zen of Python](https://peps.python.org/pep-0020/)
 - [Python Documentation](https://docs.python.org/)
 - [PyCon Talks](https://www.youtube.com/c/PyConUS)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

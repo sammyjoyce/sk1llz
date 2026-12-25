@@ -133,3 +133,7 @@ A good outcome in this style has all of the following:
 - Every reported winner includes trial count and validation protocol.
 - Portfolio construction is specified tightly enough that factor drift is detectable.
 - The claimed edge survives costs, turnover, and regime inspection.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

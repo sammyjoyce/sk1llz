@@ -136,3 +136,7 @@ If telemetry is missing:
 - Stop promoting hunts when telemetry gaps, not adversary behavior, are driving the results.
 - Stop adding clever logic if the weakest observable is still cheap to evade.
 - Stop claiming maturity growth if procedures are not being published, reused, or automated.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

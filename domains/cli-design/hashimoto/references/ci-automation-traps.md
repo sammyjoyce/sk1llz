@@ -138,3 +138,7 @@ hooks), diagnostic controls must flow through the environment, not
 command-line flags. Flags don't cross process boundaries; env vars do.
 Pick an env var name early and commit to it — renaming `TF_LOG` is now
 effectively impossible because every CI system has it baked in.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -133,3 +133,7 @@ A lockdep splat is *always* a real bug. Do not silence it; do not annotate aroun
 > If two execution contexts can both touch this byte, mark every access with `READ_ONCE` / `WRITE_ONCE` (or stronger) and write a one-line comment naming the protocol that orders them.
 
 The comment is the important half. "Protected by `dev->lock`" or "RCU-protected, written under `gp_lock`" or "atomic, ordered by `release/acquire` on `ready`" — anything but silence. If you can't write the comment, the code isn't correct yet, no matter what the test results say.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

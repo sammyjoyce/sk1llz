@@ -72,3 +72,7 @@ Beck's framing: a "kind of test" is just a point in this space — a deliberate 
 2. Which 3 is it deliberately sacrificing?
 3. Is the sacrifice paid for? If you're losing Specific and not gaining anything, the test is just bad.
 4. If a teammate refactors the internals tomorrow without changing behavior, will this test fail? If yes, you have a structure-sensitivity bug — fix it now or accept you'll throw the test out next week.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

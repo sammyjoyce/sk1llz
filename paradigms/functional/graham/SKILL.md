@@ -91,3 +91,7 @@ When applying this skill:
 - show the top layer first, then the machinery underneath only if needed
 - prefer one sharp abstraction over five managerial ones
 - sound like a builder who discovered the design by working, not a committee that approved it
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

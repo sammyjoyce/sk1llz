@@ -146,3 +146,7 @@ When reviewing or writing code in this style, run this sequence:
 6. For exported APIs, ask how you would add one new option, one new method, and one new field without breaking users.
 
 If any answer depends on "the compiler probably optimizes this" or "users probably will not do that", the API is not precise enough yet.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

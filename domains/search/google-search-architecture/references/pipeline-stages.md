@@ -124,3 +124,7 @@ The 2019 leak and the 2024 leak together confirm these named twiddlers (partial 
 Tangram — formerly codenamed Tetris — is the universal packer. It sits *after* Superroot's twiddler framework and assembles the final SERP from results across corpora (web, images, news, video, maps, knowledge panels, featured snippets, ads). It uses **Glue** (a comprehensive query log / behavior store) and NavBoost to decide which verticals to surface for a given query.
 
 Key architectural implication: **cross-corpus composition is not a twiddler problem**. A twiddler sees one corpus. If your question is "when should the video block appear above the text block?", that is Tangram logic, not web-twiddler logic.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -293,3 +293,7 @@ Pike brought together influences from:
 - **Limbo/Newsqueak** - Channels, goroutines
 - **Unix** - Composition, text streams
 - **Plan 9** - Modern systems thinking
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

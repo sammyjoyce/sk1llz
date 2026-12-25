@@ -105,3 +105,7 @@ Levien acknowledges these as viable alternatives while Xilem matures:
 3. **Join Zulip**: Ask questions, see discussions
 4. **Read the code**: Xilem repo has examples and documentation
 5. **Contribute**: Many tasks don't require "rocket science"
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

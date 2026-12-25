@@ -242,3 +242,7 @@ while (i < items.len) : (i += 1) {
 1. **"The Road to Zig 1.0"** - Design decisions explained
 2. **"Zig's Approach to Memory Safety"** - Safety without GC
 3. **"Comptime: Zig's Killer Feature"** - Compile-time computation
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

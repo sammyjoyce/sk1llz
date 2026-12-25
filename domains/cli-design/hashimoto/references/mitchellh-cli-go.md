@@ -165,3 +165,7 @@ usage text (multiple paragraphs, flag descriptions, examples).
 
 The discipline itself is the feature. If you cannot describe the command
 in 50 characters starting with a verb, the command does too much — split it.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -86,3 +86,7 @@ Use this skill when the real problem is "rare interleaving, partial failure, or 
 - Be rigid about determinism boundaries, seed capture, oracle definition, and safety-versus-liveness separation.
 - Be flexible about exact fault rates, shrinker mechanics, and scenario scheduling. Those are tuning knobs, not doctrine.
 - If a simplification makes the harness smaller but reduces reachable state space, reject it unless you can name the bug classes you are giving up.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

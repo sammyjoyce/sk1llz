@@ -139,3 +139,7 @@ If you cannot answer these questions in one page, you are still designing the wr
 - The repair loop: detection, failover, rebuild, audit.
 - The concurrency choice and the failure mode when contention rises.
 - The ownership boundary where global atomicity stops and compensation starts.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

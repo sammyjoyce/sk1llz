@@ -179,3 +179,7 @@ users pipe it through wrappers, code review, CI, and incident response.
 - If you expose diagnostics, say when they are meaningful and when they are only
   advisory. Vault diagnose is safe to run when the server is down, but some
   checks become meaningless if the server is already running.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

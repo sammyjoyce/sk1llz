@@ -125,3 +125,7 @@ Before changing anything, ask yourself:
 - If CAKE fixes latency but costs too much CPU, verify CPU saturation before blaming the algorithm. The new bottleneck may be the shaper core, not the link.
 - If Ethernet is clean and Wi-Fi is not, stop WAN tuning and switch to airtime/AQL work.
 - If ingress shaping still wastes too much bandwidth, remember that local ingress control is inherently sacrificial; the real fix is AQM at the sender's egress or provider edge.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -116,3 +116,7 @@ If debug-info regressions appear after an IR transform, start with `opt -debugif
 - Passes declare invalidation honestly.
 - IR printing and diagnostics help you localize failure without depending on already-valid IR.
 - Removing debug info is rarer than fixing it.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

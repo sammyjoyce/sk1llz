@@ -171,3 +171,7 @@ cargo run -- catalog refresh
 
 - The catalog cache lives at `~/.cache/sk1llz/skills.json`.
 - The CLI now uses `reqwest` with `rustls`, so it builds without the system OpenSSL development package.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

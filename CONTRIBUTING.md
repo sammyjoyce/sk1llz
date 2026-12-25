@@ -117,3 +117,7 @@ For paradigms, domains, or other groupings:
 ## Questions?
 
 Open an issue if you're unsure whether an engineer fits or need guidance on the format.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

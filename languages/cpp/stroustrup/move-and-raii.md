@@ -188,3 +188,7 @@ private:
 ```
 
 Without `[[nodiscard]]`, `Lock{m};` is a most-vexing-parse-adjacent bug — it creates a temporary that's destroyed immediately, releasing the lock instantly. `[[nodiscard]]` on the constructor makes the compiler warn.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

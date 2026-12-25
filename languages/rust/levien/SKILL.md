@@ -85,3 +85,7 @@ This skill is for architecture, performance, and failure-mode judgment, not API 
 - Do clip and scroll changes avoid re-encoding the whole scene?
 - Does multilingual text still behave when locale changes?
 - Does live resize stay locked to the window frame on macOS and Windows?
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

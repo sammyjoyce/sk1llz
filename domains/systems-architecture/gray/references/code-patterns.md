@@ -279,3 +279,7 @@ class GroupCommitter:
 5. **Idempotent application.** Every mutation, on both the forward and the undo path, must be idempotent. Recovery may replay the same record multiple times if the restart sequence is interrupted.
 
 If any pattern you write violates one of these five, you have a bug. They are not guidelines.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

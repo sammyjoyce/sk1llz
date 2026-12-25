@@ -174,3 +174,7 @@ The corollary rule: **the rule of `_get` / `_put` symmetry**. Every function tha
 - **`BUILD_BUG_ON(condition)`** to assert invariants at compile time. Use it to check struct sizes match hardware layouts, alignment of embedded fields, enum values matching protocol constants. A compile-time bug is free; a runtime check is not.
 - **`__must_check` on functions whose return value matters.** The compiler will warn callers who ignore it. Use this on every `_get`, every error-returning helper, every "this can fail" function.
 - **`/* fall through */` comment** (or `__attribute__((fallthrough))`) on intentional switch-case fallthrough. GCC warns on unmarked fallthrough; the warning catches real bugs.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

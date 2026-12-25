@@ -166,3 +166,7 @@ MaterialTheme.typography.bodyLarge                // 16sp / 400
 ```
 
 `Surface(tonalElevation = X.dp)` is the *correct* M3 way to apply tonal elevation in Compose — it does the surface-tint blending under the hood and respects dynamic color. Don't `Modifier.background(surfaceTint.copy(alpha = elevationAlpha))` by hand.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -271,3 +271,7 @@ WHERE dst.LogonType = 10
 2. **HELK**: https://github.com/Cyb3rWard0g/HELK
 3. **Mordor**: https://github.com/OTRF/mordor
 4. **OSSEM**: https://github.com/OTRF/OSSEM
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

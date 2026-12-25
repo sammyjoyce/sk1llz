@@ -107,3 +107,7 @@ If you skip the survey session and jump straight to "find bugs in the product," 
 | Issues get logged as bugs | Bug backlog full of "the build is slow" | No issues column in the report; nowhere else to put them |
 | 8 sessions/day plan | Testers burn out or fake reports | Manager has not internalized the 4–5/day reality |
 | Sessions fragment to 30 minutes | No deep bugs found, just shallow ones | Open-plan office, Slack, meetings; testability problem at the org level |
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*
