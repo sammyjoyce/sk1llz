@@ -5,7 +5,7 @@ edition = "2021"
 authors = ["copyleftdev"]
 description = "A package manager for AI coding skills"
 license = "Apache-2.0"
-repository = "https://github.com/copyleftdev/sk1llz"
+repository = "https://github.com/sammyjoyce/sk1llz"
 
 [dependencies]
 clap = { version = "4", features = ["derive", "env"] }

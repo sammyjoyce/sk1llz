@@ -125,8 +125,8 @@ def generate_manifest() -> dict:
     manifest = {
         "version": "1.0.0",
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "repository": "https://github.com/copyleftdev/sk1llz",
-        "raw_base_url": "https://raw.githubusercontent.com/copyleftdev/sk1llz/master",
+        "repository": "https://github.com/sammyjoyce/sk1llz",
+        "raw_base_url": "https://raw.githubusercontent.com/sammyjoyce/sk1llz/master",
         "skill_count": len(skills),
         "skills": skills,
     }

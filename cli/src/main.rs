@@ -725,13 +725,13 @@ struct SkillProfile {
 
 fn manifest_url() -> String {
     std::env::var("SKILLZ_MANIFEST_URL").unwrap_or_else(|_| {
-        "https://raw.githubusercontent.com/copyleftdev/sk1llz/master/skills.json".to_string()
+        "https://raw.githubusercontent.com/sammyjoyce/sk1llz/master/skills.json".to_string()
     })
 }
 
 fn raw_base_url() -> String {
     std::env::var("SKILLZ_RAW_BASE_URL").unwrap_or_else(|_| {
-        "https://raw.githubusercontent.com/copyleftdev/sk1llz/master".to_string()
+        "https://raw.githubusercontent.com/sammyjoyce/sk1llz/master".to_string()
     })
 }
 
