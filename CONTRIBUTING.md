@@ -26,6 +26,8 @@ languages/<lang>/<engineer-name>/
 └── examples/          # Optional: Canonical code examples
 ```
 
+If you start from `meta/skill-template`, delete the last line of each file you copy. It says that the template comes from the original project, which isn't true for your skill.
+
 ### SKILL.md Format
 
 ```yaml

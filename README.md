@@ -216,13 +216,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new skills.
 
 ## Where this comes from
 
-This is a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), taken in April 2026 under the Apache License 2.0. The idea, the choice of engineers, the first version of every skill and the program are that author's work.
+This is a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), taken in April 2026 under the Apache License 2.0. The idea, the choice of engineers, the first version of 101 skills and the program are that author's work.
 
-Changed here since: 98 of the 101 skills were rewritten, 76 supporting files and one new skill were added, and the program got a new ranking, clearer names for skills and an install script. The last line of each Markdown file says whether it comes from the original, was changed here, or was written here.
+Changed here since: 98 of the 101 skills were rewritten, 76 supporting files and one new skill were added, and the program got a new ranking, clearer names for skills and an install script. The last line of every Markdown file except this one says whether it comes from the original, was changed here, or was written here.
 
-**Hidden marks, removed on 25 December 2026.** Until then, 235 Markdown files here held an invisible mark made of zero-width characters, and this README didn't say so. A tool from the original project wrote them, to show where a copy came from. Each mark held the letters `SK1L`, a version number, a hash of `copyleftdev/sk1llz`, a hash of the file path, a time and a checksum. They held no instructions.
+**Hidden marks, removed on 25 December 2026.** Until then, 235 Markdown files here held an invisible mark made of zero-width characters, and this README didn't say so. 52 of the marks came with the copy. The other 183 were written here in April 2026, when this repository ran the original project's marking tool on its own files. The tool is there to show where a copy came from. Each mark held the letters `SK1L`, a version number, a hash of `copyleftdev/sk1llz`, a hash of the file path, a time and a checksum. They held no instructions.
 
-Each mark is now a visible line at the end of the same file that names the original project. The tool is gone, and `meta/validation/validate.py` fails if zero-width characters come back. If you installed skills before, your copies still have the marks. `sk1llz` up to v0.1.3 also downloads every skill from the original repository, where the files are still marked. Update to v0.1.4, which downloads from this one, and install your skills again.
+Each mark is now a visible line at the end of the same file that names the original project. The tool is gone, and `meta/validation/validate.py` fails if zero-width characters come back. If you installed skills before, your copies still have the marks. `sk1llz` up to v0.1.3 also downloads every skill from the original repository, where the files are still marked. Update to v0.1.4, which downloads from this one, and install your skills again. The [release note](https://github.com/sammyjoyce/sk1llz/releases/tag/v0.1.4) names three skills that have a new name.
 
 ---
 

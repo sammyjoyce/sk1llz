@@ -1,3 +1,4 @@
+# Modified from https://github.com/copyleftdev/sk1llz (Apache-2.0). The git history shows the changes.
 name: Release
 
 # Triggered on annotated or lightweight tags matching v*. Builds release
@@ -67,14 +68,14 @@ jobs:
         if: matrix.os != 'windows-latest'
         run: |
           cd cli/target/${{ matrix.target }}/release
-          tar czvf ../../../../sk1llz-${{ matrix.target }}.tar.gz sk1llz
+          tar czvf ../../../../sk1llz-${{ matrix.target }}.tar.gz sk1llz -C "$GITHUB_WORKSPACE" LICENSE
           cd ../../../..
 
       - name: Package (Windows)
         if: matrix.os == 'windows-latest'
         run: |
           cd cli/target/${{ matrix.target }}/release
-          7z a ../../../../sk1llz-${{ matrix.target }}.zip sk1llz.exe
+          7z a ../../../../sk1llz-${{ matrix.target }}.zip sk1llz.exe "${{ github.workspace }}/LICENSE"
           cd ../../../..
 
       - name: Upload artifact
