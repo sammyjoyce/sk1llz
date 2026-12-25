@@ -3682,10 +3682,10 @@ mod tests {
         let _guard = test_env_lock().lock().unwrap();
         let root = std::env::temp_dir().join(format!("sk1llz-old-cache-{}", process::id()));
         let _scoped_env = ScopedTestEnv::new(root.clone());
-        let cache_file = root.join("sk1llz").join("skills.json");
-        fs::create_dir_all(cache_file.parent().unwrap()).unwrap();
+        fs::create_dir_all(&root).unwrap();
         std::env::set_var("XDG_CACHE_HOME", &root);
         std::env::set_var("HOME", root.join("home"));
+        let cache_file = manifest_cache_path().unwrap();
 
         let mut old = sample_manifest(vec![sample_skill("old", "Old", "domains", None, &[])]);
         old.repository = ORIGINAL_REPOSITORY.to_string();
