@@ -122,4 +122,4 @@ Open an issue if you're unsure whether an engineer fits or need guidance on the 
 
 ---
 
-*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*
