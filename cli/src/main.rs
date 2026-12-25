@@ -8,12 +8,15 @@ use indicatif::{ProgressBar, ProgressStyle};
 use reqwest::blocking::Client;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
+use std::cmp::Reverse;
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fs;
 use std::io::{self, IsTerminal, Read, Write};
 use std::path::{Component, Path, PathBuf};
 use std::process;
 use std::time::{Duration, SystemTime};
+
+const ORIGINAL_REPOSITORY: &str = "https://github.com/copyleftdev/sk1llz";
 
 const HELP_EXAMPLES: &str = r#"Examples:
   sk1llz catalog list
@@ -957,12 +960,20 @@ fn load_manifest(ctx: &AppContext) -> AppResult<Manifest> {
         )
     })?;
 
-    serde_json::from_str(&content).map_err(|error| {
+    let manifest: Manifest = serde_json::from_str(&content).map_err(|error| {
         CliError::internal(
             "the cached manifest is invalid",
             format!("run 'sk1llz catalog refresh' to replace the cache ({error})"),
         )
-    })
+    })?;
+
+    // Versions up to 0.1.3 cached the original project's catalog. Its names and
+    // file lists don't match the files in this repository.
+    if manifest.repository == ORIGINAL_REPOSITORY {
+        return fetch_manifest(ctx, false);
+    }
+
+    Ok(manifest)
 }
 
 fn validate_limit(limit: usize) -> AppResult<()> {
@@ -1408,7 +1419,7 @@ fn find_similar_skills(query: &str, skills: &[Skill]) -> Vec<String> {
         })
         .collect();
 
-    scored.sort_by(|left, right| right.1.cmp(&left.1));
+    scored.sort_by_key(|item| Reverse(item.1));
     scored.into_iter().take(3).map(|(id, _)| id).collect()
 }
 
@@ -1651,7 +1662,7 @@ fn analyze_project(path: &Path) -> AppResult<ProjectAnalysis> {
     );
 
     let mut extension_counts: Vec<(String, usize)> = scan.extension_counts.into_iter().collect();
-    extension_counts.sort_by(|left, right| right.1.cmp(&left.1));
+    extension_counts.sort_by_key(|item| Reverse(item.1));
 
     let mut tokens: Vec<String> = signals.iter().map(|signal| signal.value.clone()).collect();
     tokens.sort();
@@ -2796,7 +2807,7 @@ fn cmd_catalog_search(ctx: &AppContext, args: CatalogSearchArgs) -> AppResult<Ou
         }
     }
 
-    results.sort_by(|left, right| right.score.cmp(&left.score));
+    results.sort_by_key(|result| Reverse(result.score));
     results.truncate(args.limit);
 
     let items: Vec<Value> = results
@@ -3664,6 +3675,52 @@ mod tests {
             skill_count: skills.len(),
             skills,
         }
+    }
+
+    #[test]
+    fn a_catalog_cached_from_the_original_project_is_fetched_again() {
+        let _guard = test_env_lock().lock().unwrap();
+        let root = std::env::temp_dir().join(format!("sk1llz-old-cache-{}", process::id()));
+        let _scoped_env = ScopedTestEnv::new(root.clone());
+        let cache_file = root.join("sk1llz").join("skills.json");
+        fs::create_dir_all(cache_file.parent().unwrap()).unwrap();
+        std::env::set_var("XDG_CACHE_HOME", &root);
+        std::env::set_var("HOME", root.join("home"));
+
+        let mut old = sample_manifest(vec![sample_skill("old", "Old", "domains", None, &[])]);
+        old.repository = ORIGINAL_REPOSITORY.to_string();
+        fs::write(&cache_file, serde_json::to_string(&old).unwrap()).unwrap();
+
+        let current = sample_manifest(vec![sample_skill("new", "New", "domains", None, &[])]);
+        let body = serde_json::to_string(&current).unwrap();
+        let listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+        let url = format!("http://{}/skills.json", listener.local_addr().unwrap());
+        let server = std::thread::spawn(move || {
+            let (mut stream, _) = listener.accept().unwrap();
+            let _ = stream.read(&mut [0; 2048]).unwrap();
+            write!(
+                stream,
+                "HTTP/1.1 200 OK\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
+                body.len()
+            )
+            .unwrap();
+        });
+
+        let ctx = AppContext {
+            format: OutputFormat::Json,
+            quiet: true,
+            verbose: 0,
+            color_enabled: false,
+            explicit_json: true,
+        };
+        std::env::set_var("SKILLZ_MANIFEST_URL", url);
+        let fetched = load_manifest(&ctx);
+        std::env::remove_var("SKILLZ_MANIFEST_URL");
+        assert_eq!(fetched.unwrap().skills[0].id, "new");
+        server.join().unwrap();
+
+        // The server is gone, so this one can only come from the new cache.
+        assert_eq!(load_manifest(&ctx).unwrap().skills[0].id, "new");
     }
 
     #[test]
