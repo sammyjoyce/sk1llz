@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-25T08:01:04.107765+00:00",
+  "generated_at": "2026-12-25T08:57:38.520989+00:00",
   "repository": "https://github.com/sammyjoyce/sk1llz",
   "raw_base_url": "https://raw.githubusercontent.com/sammyjoyce/sk1llz/master",
   "skill_count": 102,
@@ -29,7 +29,9 @@
       "subcategory": "api-design",
       "path": "domains/api-design/lane",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/openapi-contract-template.md",
+        "references/spectral-governance.md"
       ],
       "tags": [
         "domains",
@@ -45,7 +47,10 @@
       "subcategory": "api-design",
       "path": "domains/api-design/mendez",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/binding-cookbook.md",
+        "references/schema-evolution-matrix.md",
+        "references/v3-migration.md"
       ],
       "tags": [
         "domains",
@@ -61,7 +66,9 @@
       "subcategory": "cli-design",
       "path": "domains/cli-design/hashimoto",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/ci-automation-traps.md",
+        "references/mitchellh-cli-go.md"
       ],
       "tags": [
         "domains",
@@ -125,7 +132,10 @@
       "subcategory": "geospatial",
       "path": "domains/geospatial/s2-geometry",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/cell-id-internals.md",
+        "references/covering-tuning.md",
+        "references/proximity-and-sharding.md"
       ],
       "tags": [
         "domains",
@@ -157,7 +167,9 @@
       "subcategory": "networking",
       "path": "domains/networking/jacobson",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/diagnosis-playbook.md",
+        "references/tuning-recipes.md"
       ],
       "tags": [
         "domains",
@@ -206,7 +218,9 @@
       "subcategory": "problem-solving",
       "path": "domains/problem-solving/feynman",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/case-studies.md",
+        "references/failure-modes.md"
       ],
       "tags": [
         "domains",
@@ -222,7 +236,9 @@
       "subcategory": "problem-solving",
       "path": "domains/problem-solving/polya",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/heuristic-families.md",
+        "references/worked-example.md"
       ],
       "tags": [
         "domains",
@@ -238,7 +254,10 @@
       "subcategory": "search",
       "path": "domains/search/google-search-architecture",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/click-signals.md",
+        "references/pipeline-stages.md",
+        "references/quality-and-trust.md"
       ],
       "tags": [
         "domains",
@@ -254,7 +273,9 @@
       "subcategory": "security",
       "path": "domains/security/threat-hunting/bianco",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/pyramid_of_pain.md",
+        "scripts/pyramid_analyzer.py"
       ],
       "tags": [
         "domains",
@@ -271,7 +292,10 @@
       "subcategory": "security",
       "path": "domains/security/threat-hunting/mitre-attack",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/mapping-pitfalls.md",
+        "references/techniques.md",
+        "scripts/coverage_analyzer.py"
       ],
       "tags": [
         "domains",
@@ -297,7 +321,8 @@
       "subcategory": "security",
       "path": "domains/security/threat-hunting/rodriguez",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/methodology.md"
       ],
       "tags": [
         "domains",
@@ -314,7 +339,9 @@
       "subcategory": "security",
       "path": "domains/security/threat-hunting/roth",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/sigma_reference.md",
+        "scripts/sigma_converter.py"
       ],
       "tags": [
         "domains",
@@ -381,7 +408,12 @@
       "files": [
         "SKILL.md",
         "philosophy.md",
-        "references.md"
+        "references.md",
+        "references/code-patterns.md",
+        "references/deadlock-scaling.md",
+        "references/failure-taxonomy.md",
+        "references/isolation-anomalies.md",
+        "references/wal-durability.md"
       ],
       "tags": [
         "domains",
@@ -483,7 +515,10 @@
       "subcategory": "testing",
       "path": "domains/testing/bach",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/charters.md",
+        "references/oracles-and-coverage.md",
+        "references/sbtm-session-sheet.md"
       ],
       "tags": [
         "domains",
@@ -499,7 +534,9 @@
       "subcategory": "testing",
       "path": "domains/testing/beck-tdd",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/decision-trees.md",
+        "references/test-desiderata.md"
       ],
       "tags": [
         "domains",
@@ -515,7 +552,11 @@
       "subcategory": "testing",
       "path": "domains/testing/bolton-rst",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/breaking-test-case-addiction.md",
+        "references/oracles-few-hiccupps.md",
+        "references/sbtm-and-charters.md",
+        "references/test-framing-and-reports.md"
       ],
       "tags": [
         "domains",
@@ -547,7 +588,8 @@
       "subcategory": "testing",
       "path": "domains/testing/hypothesis",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/patterns.md"
       ],
       "tags": [
         "domains",
@@ -631,7 +673,9 @@
       "subcategory": "cpp",
       "path": "languages/cpp/alexandrescu",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/decomposing-policies.md",
+        "references/modern-replacements.md"
       ],
       "tags": [
         "languages",
@@ -853,7 +897,11 @@
       "subcategory": "go",
       "path": "languages/go/pike",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/api-evolution.md",
+        "references/concurrency-and-shutdown.md",
+        "references/philosophy.md",
+        "references/surface-area.md"
       ],
       "tags": [
         "languages",
@@ -869,7 +917,9 @@
       "subcategory": "go",
       "path": "languages/go/thompson",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/cli-conventions.md",
+        "references/data-dominates.md"
       ],
       "tags": [
         "languages",
@@ -901,7 +951,9 @@
       "subcategory": "javascript",
       "path": "languages/javascript/crockford",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/philosophy.md",
+        "scripts/jslint_check.js"
       ],
       "tags": [
         "languages",
@@ -917,7 +969,10 @@
       "subcategory": "javascript",
       "path": "languages/javascript/dodds",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/aha-testing.md",
+        "references/anti-patterns.md",
+        "references/msw-patterns.md"
       ],
       "tags": [
         "languages",
@@ -942,7 +997,10 @@
       "subcategory": "javascript",
       "path": "languages/javascript/eich",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/coercion-traps.md",
+        "references/prototype-pollution.md",
+        "references/v8-perf.md"
       ],
       "tags": [
         "languages",
@@ -1019,7 +1077,9 @@
       "subcategory": "python",
       "path": "languages/python/hettinger",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/philosophy.md",
+        "scripts/pythonic_check.py"
       ],
       "tags": [
         "languages",
@@ -1100,7 +1160,8 @@
       "subcategory": "python",
       "path": "languages/python/vanrossum",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/expert-traps.md"
       ],
       "tags": [
         "languages",
@@ -1222,7 +1283,8 @@
       "subcategory": "rust",
       "path": "languages/rust/matsakis",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/philosophy.md"
       ],
       "tags": [
         "languages",
@@ -1310,7 +1372,8 @@
       "subcategory": "zig",
       "path": "languages/zig/kelley",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/philosophy.md"
       ],
       "tags": [
         "languages",
@@ -1326,7 +1389,10 @@
       "subcategory": null,
       "path": "organizations/aqr",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/attribution.md",
+        "references/backtest-frictions.md",
+        "references/construction-code.md"
       ],
       "tags": [
         "organizations",
@@ -1420,7 +1486,9 @@
       "subcategory": "google",
       "path": "organizations/google/continuous-fuzzing",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/fuzz_techniques.md",
+        "scripts/fuzz_harness_template.py"
       ],
       "tags": [
         "organizations",
@@ -1436,7 +1504,11 @@
       "subcategory": "google",
       "path": "organizations/google/material-design",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/adaptive-layouts.md",
+        "references/dynamic-color-cookbook.md",
+        "references/motion-recipes.md",
+        "references/token-tables.md"
       ],
       "tags": [
         "organizations",
@@ -1452,7 +1524,9 @@
       "subcategory": "google",
       "path": "organizations/google/sre",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/error_budget.md",
+        "scripts/error_budget_calculator.py"
       ],
       "tags": [
         "organizations",
@@ -1468,7 +1542,8 @@
       "subcategory": "gremlin",
       "path": "organizations/gremlin/enterprise-chaos",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/attack_catalog.md"
       ],
       "tags": [
         "organizations",
@@ -1554,7 +1629,9 @@
       "subcategory": "netflix",
       "path": "organizations/netflix/chaos-engineering",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/principles.md",
+        "scripts/chaos_experiment.py"
       ],
       "tags": [
         "organizations",
@@ -1604,7 +1681,10 @@
       "subcategory": null,
       "path": "organizations/uunet",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/peering-economics.md",
+        "references/route-leak-forensics.md",
+        "references/veris-classification.md"
       ],
       "tags": [
         "organizations",
@@ -1685,7 +1765,9 @@
       "subcategory": "distributed",
       "path": "paradigms/distributed/lamport",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/philosophy.md",
+        "scripts/lamport_clock.py"
       ],
       "tags": [
         "paradigms",
@@ -1729,7 +1811,9 @@
       "subcategory": "functional",
       "path": "paradigms/functional/hickey",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/philosophy.md",
+        "scripts/simplicity_check.clj"
       ],
       "tags": [
         "paradigms",
@@ -1785,7 +1869,10 @@
       "subcategory": "systems",
       "path": "paradigms/systems/bellard",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/handwritten-simd.md",
+        "references/qemu-tcg.md",
+        "references/tcc-vstack-codegen.md"
       ],
       "tags": [
         "paradigms",
@@ -1826,7 +1913,9 @@
       "subcategory": "systems",
       "path": "paradigms/systems/click",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/hotspot-c2-pitfalls.md",
+        "references/sea-of-nodes-tradeoffs.md"
       ],
       "tags": [
         "paradigms",
@@ -1938,7 +2027,9 @@
       "subcategory": "systems",
       "path": "paradigms/systems/ritchie",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/portable-idioms.md",
+        "references/ub-and-aliasing.md"
       ],
       "tags": [
         "paradigms",
@@ -1954,7 +2045,13 @@
       "subcategory": "systems",
       "path": "paradigms/systems/thompson",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/go-concurrency-gotchas.md",
+        "references/philosophy.md",
+        "references/regex-nfa-vs-backtrack.md",
+        "references/trusting-trust-defense.md",
+        "references/utf8-invariants.md",
+        "scripts/complexity_check.sh"
       ],
       "tags": [
         "paradigms",
@@ -1977,7 +2074,12 @@
       "subcategory": "systems",
       "path": "paradigms/systems/torvalds",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/concurrency.md",
+        "references/kernel-idioms.md",
+        "references/philosophy.md",
+        "references/userspace-contract.md",
+        "scripts/kernel_style_check.sh"
       ],
       "tags": [
         "paradigms",
