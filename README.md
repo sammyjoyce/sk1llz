@@ -112,7 +112,7 @@ Customize the install:
 
 ```bash
 # Pin to a specific release (recommended for CI and reproducible setups)
-VERSION=v0.1.0 bash <(curl -fsSL https://raw.githubusercontent.com/sammyjoyce/sk1llz/master/scripts/install.sh)
+VERSION=v0.1.4 bash <(curl -fsSL https://raw.githubusercontent.com/sammyjoyce/sk1llz/master/scripts/install.sh)
 
 # Custom directory
 INSTALL_DIR=~/.local/bin bash <(curl -fsSL https://raw.githubusercontent.com/sammyjoyce/sk1llz/master/scripts/install.sh)
@@ -153,7 +153,7 @@ curl -s https://raw.githubusercontent.com/sammyjoyce/sk1llz/master/skills.json |
 
 ### Direct Invocation
 ```
-"Use the lamport-distributed-systems skill when designing this consensus protocol."
+"Use the lamport-distributed-consensus skill when designing this consensus protocol."
 "Apply stroustrup-cpp-style to review this code."
 "Think like matsakis-ownership-mastery for this lifetime issue."
 ```
